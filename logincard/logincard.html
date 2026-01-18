@@ -1,0 +1,246 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 添加以下打印设置 -->
+  <meta name="page-size" content="6in 4in">
+  <meta name="margin" content="0">
+  <title>登录信息卡片</title>
+
+  <style>
+    /* 修改打印样式部分 */
+    @media print {
+      @page {
+        size: 15.24cm 10.16cm;
+        margin: 0;
+      }
+      
+      body {
+        background: none;
+        width: 15.24cm;
+        height: 10.16cm;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .card-container {
+        width: 15.24cm;
+        height: 10.16cm;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        page-break-inside: avoid;
+        border-radius: 0;
+      }
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background-color: #f5f5f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    }
+    
+    /* 卡片容器 - 6寸照片纸尺寸 */
+    .card-container {
+      width: 15.24cm;
+      height: 10.16cm;
+      position: relative;
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+    
+    /* SVG背景容器 */
+    .svg-background {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+    
+    /* 内容区域 */
+    .content {
+      position: relative;
+      padding: 1.2cm;
+      color: #2d3748;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      z-index: 1;
+    }
+    
+    /* 标题区域 */
+    .header {
+      text-align: center;
+      margin-bottom: 0.8cm;
+    }
+    
+    .title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #3182ce;
+      text-shadow: 1px 1px 1px rgba(0,0,0,0.1);
+      letter-spacing: 0.5px;
+    }
+    
+    .url {
+      font-size: 16px;
+      color: #718096;
+      word-break: break-all;
+      font-weight: 500;
+    }
+    
+    /* 登录信息区域 */
+    .login-details {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(4px);
+      border-radius: 10px;
+      padding: 0.6cm;
+      border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    
+    .field {
+      margin-bottom: 0.4cm;
+      display: flex;
+      align-items: center;
+    }
+    
+    .field:last-child {
+      margin-bottom: 0;
+    }
+    
+    .label {
+      width: 25%;
+      font-size: 20px;
+      color: #8c9097;
+      font-weight: 600;
+    }
+    
+    .value {
+      width: 75%;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 20px;
+      font-family: 'Jetbrains Mono SemiBold','Courier New', monospace;
+      letter-spacing: 2px;
+      box-shadow: inset 0 1px 5px rgba(0,0,0,0.05);
+      border: 2px dotted #e2e8f0;
+    }
+    
+    /* 底部信息 */
+    .footer {
+      font-size: 14px;
+      text-align: center;
+      color: #718096;
+      margin-top: 0.4cm;
+      font-style: italic;
+    }
+    
+    /* 打印优化 */
+    @media print {
+      body {
+        background: none;
+      }
+      .card-container {
+        box-shadow: none;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <!-- SVG背景 -->
+    <div class="svg-background">
+      <svg width="100%" height="100%" viewBox="0 0 1524 1016" xmlns="http://www.w3.org/2000/svg">
+        <!-- 柔和的波浪背景 -->
+        <path d="M0,0 L1524,0 L1524,1016 L0,1016 Z" fill="#f8f9fa"/>
+        
+        <!-- 装饰性波浪 -->
+        <path d="M0,200 C300,150 600,250 900,200 C1200,150 1400,250 1524,200 L1524,0 L0,0 Z" fill="#e6f7ff" opacity="0.6"/>
+        
+        <!-- 左上角装饰 -->
+        <circle cx="150" cy="150" r="80" fill="#3182ce" opacity="0.05"/>
+        <circle cx="150" cy="150" r="60" fill="#3182ce" opacity="0.07"/>
+        <circle cx="150" cy="150" r="40" fill="#3182ce" opacity="0.09"/>
+        
+        <!-- 右下角装饰 -->
+        <circle cx="1374" cy="866" r="100" fill="#3182ce" opacity="0.05"/>
+        <circle cx="1374" cy="866" r="75" fill="#3182ce" opacity="0.07"/>
+        <circle cx="1374" cy="866" r="50" fill="#3182ce" opacity="0.09"/>
+        
+        <!-- 点状科技元素 -->
+        <g opacity="0.2">
+          <circle cx="300" cy="400" r="4" fill="#3182ce"/>
+          <circle cx="320" cy="420" r="2" fill="#3182ce"/>
+          <circle cx="340" cy="390" r="3" fill="#3182ce"/>
+          <circle cx="280" cy="410" r="2" fill="#3182ce"/>
+          <circle cx="310" cy="380" r="3" fill="#3182ce"/>
+          
+          <circle cx="1200" cy="300" r="4" fill="#3182ce"/>
+          <circle cx="1220" cy="320" r="2" fill="#3182ce"/>
+          <circle cx="1180" cy="310" r="3" fill="#3182ce"/>
+          <circle cx="1210" cy="290" r="2" fill="#3182ce"/>
+          <circle cx="1240" cy="330" r="3" fill="#3182ce"/>
+          
+          <circle cx="800" cy="800" r="4" fill="#3182ce"/>
+          <circle cx="820" cy="820" r="2" fill="#3182ce"/>
+          <circle cx="780" cy="810" r="3" fill="#3182ce"/>
+          <circle cx="810" cy="790" r="2" fill="#3182ce"/>
+          <circle cx="840" cy="830" r="3" fill="#3182ce"/>
+        </g>
+        
+        <!-- 连接线 -->
+        <path d="M300,400 L320,420 L340,390 L280,410 L310,380 Z" stroke="#3182ce" stroke-width="0.5" fill="none" opacity="0.2"/>
+        <path d="M1200,300 L1220,320 L1180,310 L1210,290 L1240,330 Z" stroke="#3182ce" stroke-width="0.5" fill="none" opacity="0.2"/>
+        <path d="M800,800 L820,820 L780,810 L810,790 L840,830 Z" stroke="#3182ce" stroke-width="0.5" fill="none" opacity="0.2"/>
+        
+        <!-- 微妙的网格线 -->
+        <path d="M0,250 L1524,250" stroke="#e2e8f0" stroke-width="0.5" opacity="0.5"/>
+        <path d="M0,500 L1524,500" stroke="#e2e8f0" stroke-width="0.5" opacity="0.5"/>
+        <path d="M0,750 L1524,750" stroke="#e2e8f0" stroke-width="0.5" opacity="0.5"/>
+        
+        <path d="M380,0 L380,1016" stroke="#e2e8f0" stroke-width="0.5" opacity="0.5"/>
+        <path d="M760,0 L760,1016" stroke="#e2e8f0" stroke-width="0.5" opacity="0.5"/>
+        <path d="M1140,0 L1140,1016" stroke="#e2e8f0" stroke-width="0.5" opacity="0.5"/>
+      </svg>
+    </div>
+    
+    <div class="content">
+      <!-- 标题部分 -->
+      <div class="header">
+        <div class="title">信息课</div>
+        <div class="url">www.jsitl.com</div>
+      </div>
+      
+      <!-- 登录信息部分 -->
+      <div class="login-details">
+        <div class="field">
+          <div class="label">账号</div>
+          <div class="value">18502542158</div>
+        </div>
+        <div class="field">
+          <div class="label">密码</div>
+          <div class="value">Q21bpQPQ#</div>
+        </div>
+      </div>
+      
+      <!-- 底部信息 -->
+      <div class="footer">
+        登录信息卡片 · 请妥善保管
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+[2026-01-16T11:28:50.292+08:00] will decideModelConfig base on agent.modelConfig() default {
+  MIDSCENE_MODEL_BASE_URL: 'https://ark.cn-beijing.volces.com/api/v3',
+  MIDSCENE_MODEL_API_KEY: '53e******************************8d3',
+  MIDSCENE_MODEL_NAME: 'doubao-seed-1-6-vision-250815',
+  MIDSCENE_MODEL_FAMILY: 'doubao-vision'
+}
+[2026-01-16T11:28:50.292+08:00] enter parseOpenaiSdkConfig with keys: {
+  modelName: 'MIDSCENE_MODEL_NAME',
+  socksProxy: 'MIDSCENE_MODEL_SOCKS_PROXY',
+  httpProxy: 'MIDSCENE_MODEL_HTTP_PROXY',
+  openaiBaseURL: 'MIDSCENE_MODEL_BASE_URL',
+  openaiApiKey: 'MIDSCENE_MODEL_API_KEY',
+  openaiExtraConfig: 'MIDSCENE_MODEL_INIT_CONFIG_JSON',
+  modelFamily: 'MIDSCENE_MODEL_FAMILY',
+  timeout: 'MIDSCENE_MODEL_TIMEOUT',
+  temperature: 'MIDSCENE_MODEL_TEMPERATURE'
+}
+[2026-01-16T11:28:50.293+08:00] decideModelConfig result by agent.modelConfig() with intent default {
+  socksProxy: undefined,
+  httpProxy: undefined,
+  vlModeRaw: 'doubao-vision',
+  openaiBaseURL: 'https://ark.cn-beijing.volces.com/api/v3',
+  openaiApiKey: '53e******************************8d3',
+  openaiExtraConfig: undefined,
+  vlMode: 'doubao-vision',
+  uiTarsModelVersion: undefined,
+  modelName: 'doubao-seed-1-6-vision-250815',
+  modelDescription: 'doubao-vision mode',
+  intent: 'default',
+  timeout: undefined,
+  temperature: 0
+}
+[2026-01-16T11:28:50.293+08:00] will decideModelConfig base on agent.modelConfig() insight {
+  MIDSCENE_MODEL_BASE_URL: 'https://ark.cn-beijing.volces.com/api/v3',
+  MIDSCENE_MODEL_API_KEY: '53e******************************8d3',
+  MIDSCENE_MODEL_NAME: 'doubao-seed-1-6-vision-250815',
+  MIDSCENE_MODEL_FAMILY: 'doubao-vision'
+}
+[2026-01-16T11:28:50.293+08:00] no modelName found for intent insight
+[2026-01-16T11:28:50.293+08:00] will decideModelConfig base on agent.modelConfig() planning {
+  MIDSCENE_MODEL_BASE_URL: 'https://ark.cn-beijing.volces.com/api/v3',
+  MIDSCENE_MODEL_API_KEY: '53e******************************8d3',
+  MIDSCENE_MODEL_NAME: 'doubao-seed-1-6-vision-250815',
+  MIDSCENE_MODEL_FAMILY: 'doubao-vision'
+}
+[2026-01-16T11:28:50.293+08:00] no modelName found for intent planning

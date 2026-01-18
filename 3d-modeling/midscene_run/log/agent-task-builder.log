@@ -1,0 +1,43 @@
+[2026-01-16T11:28:50.295+08:00] field 'locate' is not provided for action Scroll
+[2026-01-16T11:28:54.878+08:00] executing action Scroll {
+  deepThink: false,
+  screenshotIncluded: true,
+  domIncluded: false,
+  scrollType: 'singleAction',
+  direction: 'down',
+  distance: 500
+} taskContext.element.center: undefined
+[2026-01-16T11:28:55.082+08:00] calling action Scroll
+[2026-01-16T11:28:56.813+08:00] called action Scroll result: undefined
+[2026-01-16T13:08:26.795+08:00] will prepend locate param for field action.type=Scroll param={"prompt":"含有T+0ETF的panel","deepThink":false,"cacheable":true} locatePlan={"type":"Locate","param":{"prompt":"含有T+0ETF的panel","deepThink":false,"cacheable":true},"thought":""} hasBbox=false
+[2026-01-16T13:08:41.739+08:00] executing action Scroll {
+  deepThink: false,
+  screenshotIncluded: true,
+  domIncluded: false,
+  scrollType: 'singleAction',
+  direction: 'left',
+  distance: 500,
+  locate: {
+    center: [ 179, 225 ],
+    rect: { left: 175, top: 221, width: 8, height: 8 },
+    description: '含有T+0ETF的panel'
+  }
+} taskContext.element.center: 179,225
+[2026-01-16T13:08:41.943+08:00] calling action Scroll
+[2026-01-16T13:08:43.644+08:00] called action Scroll result: undefined
+[2026-01-16T13:09:21.542+08:00] will prepend locate param for field action.type=Scroll param={"prompt":"含有T+0ETF的panel","deepThink":false,"cacheable":true} locatePlan={"type":"Locate","param":{"prompt":"含有T+0ETF的panel","deepThink":false,"cacheable":true},"thought":""} hasBbox=false
+[2026-01-16T13:09:56.959+08:00] executing action Scroll {
+  deepThink: false,
+  screenshotIncluded: true,
+  domIncluded: false,
+  scrollType: 'singleAction',
+  direction: 'right',
+  distance: 500,
+  locate: {
+    center: [ 180, 223 ],
+    rect: { left: 176, top: 219, width: 8, height: 8 },
+    description: '含有T+0ETF的panel'
+  }
+} taskContext.element.center: 180,223
+[2026-01-16T13:09:57.163+08:00] calling action Scroll
+[2026-01-16T13:09:58.879+08:00] called action Scroll result: undefined

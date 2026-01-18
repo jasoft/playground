@@ -1,0 +1,2471 @@
+[2026-01-16T11:27:29.064+08:00] Initializing ADB with device ID: 192.168.1.153:5555
+[2026-01-16T11:27:29.069+08:00] adb shell wm,size
+[2026-01-16T11:27:29.492+08:00] adb shell wm,size end
+[2026-01-16T11:27:29.493+08:00] Using Physical size: 1440x2560
+[2026-01-16T11:27:29.493+08:00] adb shell dumpsys input | grep SurfaceOrientation
+[2026-01-16T11:27:29.708+08:00] adb shell dumpsys input | grep SurfaceOrientation end
+[2026-01-16T11:27:29.708+08:00] Screen orientation: 0
+[2026-01-16T11:27:29.708+08:00] ADB initialized successfully 
+DeviceId: 192.168.1.153:5555
+ScreenSize:
+  physical size: 1440x2560
+
+[2026-01-16T11:27:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:27:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:27:33.843+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:33.843+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:33.843+08:00] Converting to base64
+[2026-01-16T11:27:33.844+08:00] screenshotBase64 end
+[2026-01-16T11:27:33.859+08:00] screenshotBase64 begin
+[2026-01-16T11:27:33.860+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:33.860+08:00] adb takeScreenshot 
+[2026-01-16T11:27:34.601+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:34.601+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:34.601+08:00] Converting to base64
+[2026-01-16T11:27:34.601+08:00] screenshotBase64 end
+[2026-01-16T11:27:34.612+08:00] screenshotBase64 begin
+[2026-01-16T11:27:34.612+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:34.612+08:00] adb takeScreenshot 
+[2026-01-16T11:27:35.318+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:35.319+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:35.319+08:00] Converting to base64
+[2026-01-16T11:27:35.319+08:00] screenshotBase64 end
+[2026-01-16T11:27:35.330+08:00] screenshotBase64 begin
+[2026-01-16T11:27:35.330+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:35.330+08:00] adb takeScreenshot 
+[2026-01-16T11:27:36.110+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:36.111+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:36.111+08:00] Converting to base64
+[2026-01-16T11:27:36.111+08:00] screenshotBase64 end
+[2026-01-16T11:27:36.122+08:00] screenshotBase64 begin
+[2026-01-16T11:27:36.122+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:36.122+08:00] adb takeScreenshot 
+[2026-01-16T11:27:36.840+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:36.840+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:36.840+08:00] Converting to base64
+[2026-01-16T11:27:36.841+08:00] screenshotBase64 end
+[2026-01-16T11:27:36.852+08:00] screenshotBase64 begin
+[2026-01-16T11:27:36.852+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:36.852+08:00] adb takeScreenshot 
+[2026-01-16T11:27:37.522+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:37.523+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:37.523+08:00] Converting to base64
+[2026-01-16T11:27:37.523+08:00] screenshotBase64 end
+[2026-01-16T11:27:37.533+08:00] screenshotBase64 begin
+[2026-01-16T11:27:37.533+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:37.533+08:00] adb takeScreenshot 
+[2026-01-16T11:27:38.196+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:38.196+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:38.196+08:00] Converting to base64
+[2026-01-16T11:27:38.197+08:00] screenshotBase64 end
+[2026-01-16T11:27:39.215+08:00] screenshotBase64 begin
+[2026-01-16T11:27:39.215+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:39.215+08:00] adb takeScreenshot 
+[2026-01-16T11:27:39.897+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:39.897+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:39.897+08:00] Converting to base64
+[2026-01-16T11:27:39.897+08:00] screenshotBase64 end
+[2026-01-16T11:27:44.208+08:00] screenshotBase64 begin
+[2026-01-16T11:27:44.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:44.208+08:00] adb takeScreenshot 
+[2026-01-16T11:27:44.893+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:44.893+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:44.893+08:00] Converting to base64
+[2026-01-16T11:27:44.894+08:00] screenshotBase64 end
+[2026-01-16T11:27:49.207+08:00] screenshotBase64 begin
+[2026-01-16T11:27:49.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:49.207+08:00] adb takeScreenshot 
+[2026-01-16T11:27:49.836+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:49.836+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:49.836+08:00] Converting to base64
+[2026-01-16T11:27:49.837+08:00] screenshotBase64 end
+[2026-01-16T11:27:54.207+08:00] screenshotBase64 begin
+[2026-01-16T11:27:54.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:54.207+08:00] adb takeScreenshot 
+[2026-01-16T11:27:54.858+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:54.859+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:54.859+08:00] Converting to base64
+[2026-01-16T11:27:54.859+08:00] screenshotBase64 end
+[2026-01-16T11:27:59.206+08:00] screenshotBase64 begin
+[2026-01-16T11:27:59.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:27:59.207+08:00] adb takeScreenshot 
+[2026-01-16T11:27:59.829+08:00] adb takeScreenshot  end
+[2026-01-16T11:27:59.829+08:00] adb.takeScreenshot completed
+[2026-01-16T11:27:59.829+08:00] Converting to base64
+[2026-01-16T11:27:59.830+08:00] screenshotBase64 end
+[2026-01-16T11:28:04.207+08:00] screenshotBase64 begin
+[2026-01-16T11:28:04.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:04.207+08:00] adb takeScreenshot 
+[2026-01-16T11:28:04.879+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:04.879+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:04.879+08:00] Converting to base64
+[2026-01-16T11:28:04.880+08:00] screenshotBase64 end
+[2026-01-16T11:28:09.207+08:00] screenshotBase64 begin
+[2026-01-16T11:28:09.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:09.207+08:00] adb takeScreenshot 
+[2026-01-16T11:28:09.922+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:09.922+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:09.922+08:00] Converting to base64
+[2026-01-16T11:28:09.923+08:00] screenshotBase64 end
+[2026-01-16T11:28:14.209+08:00] screenshotBase64 begin
+[2026-01-16T11:28:14.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:14.209+08:00] adb takeScreenshot 
+[2026-01-16T11:28:14.998+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:14.998+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:14.998+08:00] Converting to base64
+[2026-01-16T11:28:14.999+08:00] screenshotBase64 end
+[2026-01-16T11:28:19.207+08:00] screenshotBase64 begin
+[2026-01-16T11:28:19.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:19.207+08:00] adb takeScreenshot 
+[2026-01-16T11:28:20.019+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:20.019+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:20.019+08:00] Converting to base64
+[2026-01-16T11:28:20.019+08:00] screenshotBase64 end
+[2026-01-16T11:28:24.207+08:00] screenshotBase64 begin
+[2026-01-16T11:28:24.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:24.207+08:00] adb takeScreenshot 
+[2026-01-16T11:28:24.986+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:24.987+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:24.987+08:00] Converting to base64
+[2026-01-16T11:28:24.987+08:00] screenshotBase64 end
+[2026-01-16T11:28:29.207+08:00] screenshotBase64 begin
+[2026-01-16T11:28:29.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:29.207+08:00] adb takeScreenshot 
+[2026-01-16T11:28:29.992+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:29.992+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:29.992+08:00] Converting to base64
+[2026-01-16T11:28:29.993+08:00] screenshotBase64 end
+[2026-01-16T11:28:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:28:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:28:33.463+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:33.463+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:33.463+08:00] Converting to base64
+[2026-01-16T11:28:33.463+08:00] screenshotBase64 end
+[2026-01-16T11:28:34.208+08:00] screenshotBase64 begin
+[2026-01-16T11:28:34.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:34.208+08:00] adb takeScreenshot 
+[2026-01-16T11:28:34.997+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:34.997+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:34.997+08:00] Converting to base64
+[2026-01-16T11:28:34.998+08:00] screenshotBase64 end
+[2026-01-16T11:28:39.208+08:00] screenshotBase64 begin
+[2026-01-16T11:28:39.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:39.208+08:00] adb takeScreenshot 
+[2026-01-16T11:28:40.003+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:40.003+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:40.003+08:00] Converting to base64
+[2026-01-16T11:28:40.004+08:00] screenshotBase64 end
+[2026-01-16T11:28:44.207+08:00] screenshotBase64 begin
+[2026-01-16T11:28:44.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:44.208+08:00] adb takeScreenshot 
+[2026-01-16T11:28:44.989+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:44.989+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:44.989+08:00] Converting to base64
+[2026-01-16T11:28:44.990+08:00] screenshotBase64 end
+[2026-01-16T11:28:49.215+08:00] screenshotBase64 begin
+[2026-01-16T11:28:49.215+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:49.215+08:00] adb takeScreenshot 
+[2026-01-16T11:28:49.874+08:00] Initializing ADB with device ID: 192.168.1.153:5555
+[2026-01-16T11:28:49.877+08:00] adb shell wm,size
+[2026-01-16T11:28:50.010+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:50.011+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:50.011+08:00] Converting to base64
+[2026-01-16T11:28:50.011+08:00] screenshotBase64 end
+[2026-01-16T11:28:50.084+08:00] adb shell wm,size end
+[2026-01-16T11:28:50.084+08:00] Using Physical size: 1440x2560
+[2026-01-16T11:28:50.084+08:00] adb shell dumpsys input | grep SurfaceOrientation
+[2026-01-16T11:28:50.283+08:00] adb shell dumpsys input | grep SurfaceOrientation end
+[2026-01-16T11:28:50.283+08:00] Screen orientation: 0
+[2026-01-16T11:28:50.283+08:00] ADB initialized successfully 
+DeviceId: 192.168.1.153:5555
+ScreenSize:
+  physical size: 1440x2560
+
+[2026-01-16T11:28:52.136+08:00] screenshotBase64 begin
+[2026-01-16T11:28:52.136+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:52.136+08:00] adb takeScreenshot 
+[2026-01-16T11:28:52.935+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:52.936+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:52.936+08:00] Converting to base64
+[2026-01-16T11:28:52.936+08:00] screenshotBase64 end
+[2026-01-16T11:28:52.937+08:00] adb getScreenDensity 
+[2026-01-16T11:28:53.137+08:00] adb getScreenDensity  end
+[2026-01-16T11:28:53.137+08:00] Initialized device pixel ratio: 4
+[2026-01-16T11:28:54.731+08:00] screenshotBase64 begin
+[2026-01-16T11:28:54.731+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:54.731+08:00] adb takeScreenshot 
+[2026-01-16T11:28:55.082+08:00] adb shell input swipe 360 640 360 -1280 1000
+[2026-01-16T11:28:55.537+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:55.538+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:55.538+08:00] Converting to base64
+[2026-01-16T11:28:55.538+08:00] screenshotBase64 end
+[2026-01-16T11:28:56.312+08:00] adb shell input swipe 360 640 360 -1280 1000 end
+[2026-01-16T11:28:57.115+08:00] screenshotBase64 begin
+[2026-01-16T11:28:57.115+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:57.115+08:00] adb takeScreenshot 
+[2026-01-16T11:28:57.606+08:00] adb takeScreenshot  end
+[2026-01-16T11:28:57.606+08:00] adb.takeScreenshot completed
+[2026-01-16T11:28:57.606+08:00] Converting to base64
+[2026-01-16T11:28:57.606+08:00] screenshotBase64 end
+[2026-01-16T11:28:59.482+08:00] screenshotBase64 begin
+[2026-01-16T11:28:59.483+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:28:59.483+08:00] adb takeScreenshot 
+[2026-01-16T11:29:00.011+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:00.011+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:00.011+08:00] Converting to base64
+[2026-01-16T11:29:00.012+08:00] screenshotBase64 end
+[2026-01-16T11:29:04.207+08:00] screenshotBase64 begin
+[2026-01-16T11:29:04.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:04.207+08:00] adb takeScreenshot 
+[2026-01-16T11:29:04.686+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:04.686+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:04.686+08:00] Converting to base64
+[2026-01-16T11:29:04.687+08:00] screenshotBase64 end
+[2026-01-16T11:29:09.209+08:00] screenshotBase64 begin
+[2026-01-16T11:29:09.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:09.209+08:00] adb takeScreenshot 
+[2026-01-16T11:29:09.747+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:09.747+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:09.747+08:00] Converting to base64
+[2026-01-16T11:29:09.748+08:00] screenshotBase64 end
+[2026-01-16T11:29:14.208+08:00] screenshotBase64 begin
+[2026-01-16T11:29:14.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:14.208+08:00] adb takeScreenshot 
+[2026-01-16T11:29:14.713+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:14.713+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:14.713+08:00] Converting to base64
+[2026-01-16T11:29:14.714+08:00] screenshotBase64 end
+[2026-01-16T11:29:19.216+08:00] screenshotBase64 begin
+[2026-01-16T11:29:19.216+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:19.216+08:00] adb takeScreenshot 
+[2026-01-16T11:29:19.737+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:19.737+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:19.738+08:00] Converting to base64
+[2026-01-16T11:29:19.738+08:00] screenshotBase64 end
+[2026-01-16T11:29:24.213+08:00] screenshotBase64 begin
+[2026-01-16T11:29:24.213+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:24.213+08:00] adb takeScreenshot 
+[2026-01-16T11:29:24.714+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:24.714+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:24.714+08:00] Converting to base64
+[2026-01-16T11:29:24.716+08:00] screenshotBase64 end
+[2026-01-16T11:29:29.208+08:00] screenshotBase64 begin
+[2026-01-16T11:29:29.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:29.208+08:00] adb takeScreenshot 
+[2026-01-16T11:29:29.705+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:29.705+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:29.705+08:00] Converting to base64
+[2026-01-16T11:29:29.706+08:00] screenshotBase64 end
+[2026-01-16T11:29:32.702+08:00] screenshotBase64 begin
+[2026-01-16T11:29:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:32.703+08:00] adb takeScreenshot 
+[2026-01-16T11:29:33.193+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:33.194+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:33.194+08:00] Converting to base64
+[2026-01-16T11:29:33.195+08:00] screenshotBase64 end
+[2026-01-16T11:29:34.207+08:00] screenshotBase64 begin
+[2026-01-16T11:29:34.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:34.207+08:00] adb takeScreenshot 
+[2026-01-16T11:29:34.687+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:34.687+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:34.687+08:00] Converting to base64
+[2026-01-16T11:29:34.687+08:00] screenshotBase64 end
+[2026-01-16T11:29:39.217+08:00] screenshotBase64 begin
+[2026-01-16T11:29:39.217+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:39.217+08:00] adb takeScreenshot 
+[2026-01-16T11:29:39.747+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:39.747+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:39.747+08:00] Converting to base64
+[2026-01-16T11:29:39.748+08:00] screenshotBase64 end
+[2026-01-16T11:29:44.207+08:00] screenshotBase64 begin
+[2026-01-16T11:29:44.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:44.208+08:00] adb takeScreenshot 
+[2026-01-16T11:29:44.720+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:44.720+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:44.720+08:00] Converting to base64
+[2026-01-16T11:29:44.721+08:00] screenshotBase64 end
+[2026-01-16T11:29:49.699+08:00] screenshotBase64 begin
+[2026-01-16T11:29:49.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:49.699+08:00] adb takeScreenshot 
+[2026-01-16T11:29:50.187+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:50.187+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:50.187+08:00] Converting to base64
+[2026-01-16T11:29:50.187+08:00] screenshotBase64 end
+[2026-01-16T11:29:54.704+08:00] screenshotBase64 begin
+[2026-01-16T11:29:54.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:54.704+08:00] adb takeScreenshot 
+[2026-01-16T11:29:55.271+08:00] adb takeScreenshot  end
+[2026-01-16T11:29:55.271+08:00] adb.takeScreenshot completed
+[2026-01-16T11:29:55.271+08:00] Converting to base64
+[2026-01-16T11:29:55.272+08:00] screenshotBase64 end
+[2026-01-16T11:29:59.698+08:00] screenshotBase64 begin
+[2026-01-16T11:29:59.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:29:59.698+08:00] adb takeScreenshot 
+[2026-01-16T11:30:00.186+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:00.186+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:00.186+08:00] Converting to base64
+[2026-01-16T11:30:00.186+08:00] screenshotBase64 end
+[2026-01-16T11:30:04.703+08:00] screenshotBase64 begin
+[2026-01-16T11:30:04.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:04.704+08:00] adb takeScreenshot 
+[2026-01-16T11:30:05.195+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:05.195+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:05.195+08:00] Converting to base64
+[2026-01-16T11:30:05.196+08:00] screenshotBase64 end
+[2026-01-16T11:30:09.701+08:00] screenshotBase64 begin
+[2026-01-16T11:30:09.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:09.701+08:00] adb takeScreenshot 
+[2026-01-16T11:30:10.274+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:10.274+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:10.274+08:00] Converting to base64
+[2026-01-16T11:30:10.275+08:00] screenshotBase64 end
+[2026-01-16T11:30:14.703+08:00] screenshotBase64 begin
+[2026-01-16T11:30:14.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:14.703+08:00] adb takeScreenshot 
+[2026-01-16T11:30:15.233+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:15.233+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:15.233+08:00] Converting to base64
+[2026-01-16T11:30:15.234+08:00] screenshotBase64 end
+[2026-01-16T11:30:19.698+08:00] screenshotBase64 begin
+[2026-01-16T11:30:19.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:19.699+08:00] adb takeScreenshot 
+[2026-01-16T11:30:20.217+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:20.217+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:20.217+08:00] Converting to base64
+[2026-01-16T11:30:20.217+08:00] screenshotBase64 end
+[2026-01-16T11:30:24.704+08:00] screenshotBase64 begin
+[2026-01-16T11:30:24.705+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:24.705+08:00] adb takeScreenshot 
+[2026-01-16T11:30:25.251+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:25.251+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:25.251+08:00] Converting to base64
+[2026-01-16T11:30:25.252+08:00] screenshotBase64 end
+[2026-01-16T11:30:29.697+08:00] screenshotBase64 begin
+[2026-01-16T11:30:29.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:29.698+08:00] adb takeScreenshot 
+[2026-01-16T11:30:30.258+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:30.259+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:30.259+08:00] Converting to base64
+[2026-01-16T11:30:30.259+08:00] screenshotBase64 end
+[2026-01-16T11:30:32.711+08:00] screenshotBase64 begin
+[2026-01-16T11:30:32.712+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:32.712+08:00] adb takeScreenshot 
+[2026-01-16T11:30:33.272+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:33.272+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:33.272+08:00] Converting to base64
+[2026-01-16T11:30:33.274+08:00] screenshotBase64 end
+[2026-01-16T11:30:34.703+08:00] screenshotBase64 begin
+[2026-01-16T11:30:34.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:34.703+08:00] adb takeScreenshot 
+[2026-01-16T11:30:35.207+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:35.207+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:35.207+08:00] Converting to base64
+[2026-01-16T11:30:35.207+08:00] screenshotBase64 end
+[2026-01-16T11:30:39.697+08:00] screenshotBase64 begin
+[2026-01-16T11:30:39.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:39.698+08:00] adb takeScreenshot 
+[2026-01-16T11:30:40.241+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:40.241+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:40.241+08:00] Converting to base64
+[2026-01-16T11:30:40.242+08:00] screenshotBase64 end
+[2026-01-16T11:30:44.702+08:00] screenshotBase64 begin
+[2026-01-16T11:30:44.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:30:44.702+08:00] adb takeScreenshot 
+[2026-01-16T11:30:45.266+08:00] adb takeScreenshot  end
+[2026-01-16T11:30:45.266+08:00] adb.takeScreenshot completed
+[2026-01-16T11:30:45.266+08:00] Converting to base64
+[2026-01-16T11:30:45.266+08:00] screenshotBase64 end
+[2026-01-16T11:31:32.699+08:00] screenshotBase64 begin
+[2026-01-16T11:31:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:31:32.699+08:00] adb takeScreenshot 
+[2026-01-16T11:31:33.250+08:00] adb takeScreenshot  end
+[2026-01-16T11:31:33.251+08:00] adb.takeScreenshot completed
+[2026-01-16T11:31:33.251+08:00] Converting to base64
+[2026-01-16T11:31:33.251+08:00] screenshotBase64 end
+[2026-01-16T11:31:33.261+08:00] screenshotBase64 begin
+[2026-01-16T11:31:33.262+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:31:33.262+08:00] adb takeScreenshot 
+[2026-01-16T11:31:33.744+08:00] adb takeScreenshot  end
+[2026-01-16T11:31:33.744+08:00] adb.takeScreenshot completed
+[2026-01-16T11:31:33.745+08:00] Converting to base64
+[2026-01-16T11:31:33.745+08:00] screenshotBase64 end
+[2026-01-16T11:32:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:32:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:32:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:32:33.190+08:00] adb takeScreenshot  end
+[2026-01-16T11:32:33.190+08:00] adb.takeScreenshot completed
+[2026-01-16T11:32:33.190+08:00] Converting to base64
+[2026-01-16T11:32:33.191+08:00] screenshotBase64 end
+[2026-01-16T11:32:33.198+08:00] screenshotBase64 begin
+[2026-01-16T11:32:33.199+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:32:33.199+08:00] adb takeScreenshot 
+[2026-01-16T11:32:33.685+08:00] adb takeScreenshot  end
+[2026-01-16T11:32:33.685+08:00] adb.takeScreenshot completed
+[2026-01-16T11:32:33.685+08:00] Converting to base64
+[2026-01-16T11:32:33.685+08:00] screenshotBase64 end
+[2026-01-16T11:33:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:33:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:33:32.702+08:00] adb takeScreenshot 
+[2026-01-16T11:33:33.190+08:00] adb takeScreenshot  end
+[2026-01-16T11:33:33.190+08:00] adb.takeScreenshot completed
+[2026-01-16T11:33:33.190+08:00] Converting to base64
+[2026-01-16T11:33:33.191+08:00] screenshotBase64 end
+[2026-01-16T11:33:33.201+08:00] screenshotBase64 begin
+[2026-01-16T11:33:33.201+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:33:33.201+08:00] adb takeScreenshot 
+[2026-01-16T11:33:33.667+08:00] adb takeScreenshot  end
+[2026-01-16T11:33:33.667+08:00] adb.takeScreenshot completed
+[2026-01-16T11:33:33.667+08:00] Converting to base64
+[2026-01-16T11:33:33.668+08:00] screenshotBase64 end
+[2026-01-16T11:34:32.699+08:00] screenshotBase64 begin
+[2026-01-16T11:34:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:34:32.699+08:00] adb takeScreenshot 
+[2026-01-16T11:34:33.219+08:00] adb takeScreenshot  end
+[2026-01-16T11:34:33.219+08:00] adb.takeScreenshot completed
+[2026-01-16T11:34:33.219+08:00] Converting to base64
+[2026-01-16T11:34:33.220+08:00] screenshotBase64 end
+[2026-01-16T11:34:33.243+08:00] screenshotBase64 begin
+[2026-01-16T11:34:33.243+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:34:33.243+08:00] adb takeScreenshot 
+[2026-01-16T11:34:33.736+08:00] adb takeScreenshot  end
+[2026-01-16T11:34:33.736+08:00] adb.takeScreenshot completed
+[2026-01-16T11:34:33.736+08:00] Converting to base64
+[2026-01-16T11:34:33.737+08:00] screenshotBase64 end
+[2026-01-16T11:35:32.702+08:00] screenshotBase64 begin
+[2026-01-16T11:35:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:35:32.702+08:00] adb takeScreenshot 
+[2026-01-16T11:35:33.184+08:00] adb takeScreenshot  end
+[2026-01-16T11:35:33.184+08:00] adb.takeScreenshot completed
+[2026-01-16T11:35:33.184+08:00] Converting to base64
+[2026-01-16T11:35:33.185+08:00] screenshotBase64 end
+[2026-01-16T11:35:33.194+08:00] screenshotBase64 begin
+[2026-01-16T11:35:33.194+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:35:33.194+08:00] adb takeScreenshot 
+[2026-01-16T11:35:33.683+08:00] adb takeScreenshot  end
+[2026-01-16T11:35:33.683+08:00] adb.takeScreenshot completed
+[2026-01-16T11:35:33.683+08:00] Converting to base64
+[2026-01-16T11:35:33.683+08:00] screenshotBase64 end
+[2026-01-16T11:36:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:36:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:36:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:36:33.168+08:00] adb takeScreenshot  end
+[2026-01-16T11:36:33.168+08:00] adb.takeScreenshot completed
+[2026-01-16T11:36:33.168+08:00] Converting to base64
+[2026-01-16T11:36:33.168+08:00] screenshotBase64 end
+[2026-01-16T11:36:33.205+08:00] screenshotBase64 begin
+[2026-01-16T11:36:33.205+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:36:33.205+08:00] adb takeScreenshot 
+[2026-01-16T11:36:33.688+08:00] adb takeScreenshot  end
+[2026-01-16T11:36:33.688+08:00] adb.takeScreenshot completed
+[2026-01-16T11:36:33.688+08:00] Converting to base64
+[2026-01-16T11:36:33.689+08:00] screenshotBase64 end
+[2026-01-16T11:37:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:37:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:37:32.702+08:00] adb takeScreenshot 
+[2026-01-16T11:37:33.191+08:00] adb takeScreenshot  end
+[2026-01-16T11:37:33.191+08:00] adb.takeScreenshot completed
+[2026-01-16T11:37:33.191+08:00] Converting to base64
+[2026-01-16T11:37:33.191+08:00] screenshotBase64 end
+[2026-01-16T11:37:33.202+08:00] screenshotBase64 begin
+[2026-01-16T11:37:33.202+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:37:33.202+08:00] adb takeScreenshot 
+[2026-01-16T11:37:33.669+08:00] adb takeScreenshot  end
+[2026-01-16T11:37:33.669+08:00] adb.takeScreenshot completed
+[2026-01-16T11:37:33.669+08:00] Converting to base64
+[2026-01-16T11:37:33.670+08:00] screenshotBase64 end
+[2026-01-16T11:38:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:38:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:38:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:38:33.201+08:00] adb takeScreenshot  end
+[2026-01-16T11:38:33.201+08:00] adb.takeScreenshot completed
+[2026-01-16T11:38:33.201+08:00] Converting to base64
+[2026-01-16T11:38:33.202+08:00] screenshotBase64 end
+[2026-01-16T11:38:33.214+08:00] screenshotBase64 begin
+[2026-01-16T11:38:33.214+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:38:33.214+08:00] adb takeScreenshot 
+[2026-01-16T11:38:33.681+08:00] adb takeScreenshot  end
+[2026-01-16T11:38:33.681+08:00] adb.takeScreenshot completed
+[2026-01-16T11:38:33.681+08:00] Converting to base64
+[2026-01-16T11:38:33.681+08:00] screenshotBase64 end
+[2026-01-16T11:39:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:39:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:39:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:39:33.229+08:00] adb takeScreenshot  end
+[2026-01-16T11:39:33.229+08:00] adb.takeScreenshot completed
+[2026-01-16T11:39:33.229+08:00] Converting to base64
+[2026-01-16T11:39:33.230+08:00] screenshotBase64 end
+[2026-01-16T11:39:33.268+08:00] screenshotBase64 begin
+[2026-01-16T11:39:33.268+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:39:33.268+08:00] adb takeScreenshot 
+[2026-01-16T11:39:33.740+08:00] adb takeScreenshot  end
+[2026-01-16T11:39:33.740+08:00] adb.takeScreenshot completed
+[2026-01-16T11:39:33.740+08:00] Converting to base64
+[2026-01-16T11:39:33.741+08:00] screenshotBase64 end
+[2026-01-16T11:40:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:40:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:40:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:40:33.230+08:00] adb takeScreenshot  end
+[2026-01-16T11:40:33.230+08:00] adb.takeScreenshot completed
+[2026-01-16T11:40:33.230+08:00] Converting to base64
+[2026-01-16T11:40:33.230+08:00] screenshotBase64 end
+[2026-01-16T11:40:33.242+08:00] screenshotBase64 begin
+[2026-01-16T11:40:33.242+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:40:33.242+08:00] adb takeScreenshot 
+[2026-01-16T11:40:33.708+08:00] adb takeScreenshot  end
+[2026-01-16T11:40:33.708+08:00] adb.takeScreenshot completed
+[2026-01-16T11:40:33.708+08:00] Converting to base64
+[2026-01-16T11:40:33.708+08:00] screenshotBase64 end
+[2026-01-16T11:41:32.702+08:00] screenshotBase64 begin
+[2026-01-16T11:41:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:41:32.702+08:00] adb takeScreenshot 
+[2026-01-16T11:41:33.243+08:00] adb takeScreenshot  end
+[2026-01-16T11:41:33.244+08:00] adb.takeScreenshot completed
+[2026-01-16T11:41:33.244+08:00] Converting to base64
+[2026-01-16T11:41:33.244+08:00] screenshotBase64 end
+[2026-01-16T11:41:33.253+08:00] screenshotBase64 begin
+[2026-01-16T11:41:33.253+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:41:33.253+08:00] adb takeScreenshot 
+[2026-01-16T11:41:33.726+08:00] adb takeScreenshot  end
+[2026-01-16T11:41:33.726+08:00] adb.takeScreenshot completed
+[2026-01-16T11:41:33.726+08:00] Converting to base64
+[2026-01-16T11:41:33.726+08:00] screenshotBase64 end
+[2026-01-16T11:42:32.702+08:00] screenshotBase64 begin
+[2026-01-16T11:42:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:42:32.703+08:00] adb takeScreenshot 
+[2026-01-16T11:42:33.200+08:00] adb takeScreenshot  end
+[2026-01-16T11:42:33.200+08:00] adb.takeScreenshot completed
+[2026-01-16T11:42:33.200+08:00] Converting to base64
+[2026-01-16T11:42:33.200+08:00] screenshotBase64 end
+[2026-01-16T11:42:33.237+08:00] screenshotBase64 begin
+[2026-01-16T11:42:33.237+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:42:33.237+08:00] adb takeScreenshot 
+[2026-01-16T11:42:33.726+08:00] adb takeScreenshot  end
+[2026-01-16T11:42:33.726+08:00] adb.takeScreenshot completed
+[2026-01-16T11:42:33.726+08:00] Converting to base64
+[2026-01-16T11:42:33.726+08:00] screenshotBase64 end
+[2026-01-16T11:43:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:43:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:43:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:43:33.187+08:00] adb takeScreenshot  end
+[2026-01-16T11:43:33.187+08:00] adb.takeScreenshot completed
+[2026-01-16T11:43:33.187+08:00] Converting to base64
+[2026-01-16T11:43:33.188+08:00] screenshotBase64 end
+[2026-01-16T11:43:33.224+08:00] screenshotBase64 begin
+[2026-01-16T11:43:33.224+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:43:33.224+08:00] adb takeScreenshot 
+[2026-01-16T11:43:33.700+08:00] adb takeScreenshot  end
+[2026-01-16T11:43:33.700+08:00] adb.takeScreenshot completed
+[2026-01-16T11:43:33.700+08:00] Converting to base64
+[2026-01-16T11:43:33.700+08:00] screenshotBase64 end
+[2026-01-16T11:44:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:44:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:44:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:44:33.187+08:00] adb takeScreenshot  end
+[2026-01-16T11:44:33.187+08:00] adb.takeScreenshot completed
+[2026-01-16T11:44:33.187+08:00] Converting to base64
+[2026-01-16T11:44:33.188+08:00] screenshotBase64 end
+[2026-01-16T11:44:33.225+08:00] screenshotBase64 begin
+[2026-01-16T11:44:33.225+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:44:33.225+08:00] adb takeScreenshot 
+[2026-01-16T11:44:33.697+08:00] adb takeScreenshot  end
+[2026-01-16T11:44:33.697+08:00] adb.takeScreenshot completed
+[2026-01-16T11:44:33.697+08:00] Converting to base64
+[2026-01-16T11:44:33.697+08:00] screenshotBase64 end
+[2026-01-16T11:45:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:45:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:45:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:45:33.195+08:00] adb takeScreenshot  end
+[2026-01-16T11:45:33.196+08:00] adb.takeScreenshot completed
+[2026-01-16T11:45:33.196+08:00] Converting to base64
+[2026-01-16T11:45:33.196+08:00] screenshotBase64 end
+[2026-01-16T11:45:33.206+08:00] screenshotBase64 begin
+[2026-01-16T11:45:33.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:45:33.206+08:00] adb takeScreenshot 
+[2026-01-16T11:45:33.670+08:00] adb takeScreenshot  end
+[2026-01-16T11:45:33.671+08:00] adb.takeScreenshot completed
+[2026-01-16T11:45:33.671+08:00] Converting to base64
+[2026-01-16T11:45:33.671+08:00] screenshotBase64 end
+[2026-01-16T11:46:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:46:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:46:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:46:33.188+08:00] adb takeScreenshot  end
+[2026-01-16T11:46:33.188+08:00] adb.takeScreenshot completed
+[2026-01-16T11:46:33.188+08:00] Converting to base64
+[2026-01-16T11:46:33.189+08:00] screenshotBase64 end
+[2026-01-16T11:46:33.200+08:00] screenshotBase64 begin
+[2026-01-16T11:46:33.200+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:46:33.200+08:00] adb takeScreenshot 
+[2026-01-16T11:46:33.689+08:00] adb takeScreenshot  end
+[2026-01-16T11:46:33.689+08:00] adb.takeScreenshot completed
+[2026-01-16T11:46:33.689+08:00] Converting to base64
+[2026-01-16T11:46:33.690+08:00] screenshotBase64 end
+[2026-01-16T11:47:32.703+08:00] screenshotBase64 begin
+[2026-01-16T11:47:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:47:32.703+08:00] adb takeScreenshot 
+[2026-01-16T11:47:33.180+08:00] adb takeScreenshot  end
+[2026-01-16T11:47:33.180+08:00] adb.takeScreenshot completed
+[2026-01-16T11:47:33.180+08:00] Converting to base64
+[2026-01-16T11:47:33.181+08:00] screenshotBase64 end
+[2026-01-16T11:47:33.191+08:00] screenshotBase64 begin
+[2026-01-16T11:47:33.192+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:47:33.192+08:00] adb takeScreenshot 
+[2026-01-16T11:47:33.686+08:00] adb takeScreenshot  end
+[2026-01-16T11:47:33.686+08:00] adb.takeScreenshot completed
+[2026-01-16T11:47:33.686+08:00] Converting to base64
+[2026-01-16T11:47:33.687+08:00] screenshotBase64 end
+[2026-01-16T11:48:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:48:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:48:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:48:33.159+08:00] adb takeScreenshot  end
+[2026-01-16T11:48:33.159+08:00] adb.takeScreenshot completed
+[2026-01-16T11:48:33.159+08:00] Converting to base64
+[2026-01-16T11:48:33.159+08:00] screenshotBase64 end
+[2026-01-16T11:48:33.170+08:00] screenshotBase64 begin
+[2026-01-16T11:48:33.170+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:48:33.170+08:00] adb takeScreenshot 
+[2026-01-16T11:48:33.670+08:00] adb takeScreenshot  end
+[2026-01-16T11:48:33.671+08:00] adb.takeScreenshot completed
+[2026-01-16T11:48:33.671+08:00] Converting to base64
+[2026-01-16T11:48:33.671+08:00] screenshotBase64 end
+[2026-01-16T11:49:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:49:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:49:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:49:33.190+08:00] adb takeScreenshot  end
+[2026-01-16T11:49:33.190+08:00] adb.takeScreenshot completed
+[2026-01-16T11:49:33.190+08:00] Converting to base64
+[2026-01-16T11:49:33.191+08:00] screenshotBase64 end
+[2026-01-16T11:49:33.200+08:00] screenshotBase64 begin
+[2026-01-16T11:49:33.201+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:49:33.201+08:00] adb takeScreenshot 
+[2026-01-16T11:49:33.691+08:00] adb takeScreenshot  end
+[2026-01-16T11:49:33.691+08:00] adb.takeScreenshot completed
+[2026-01-16T11:49:33.691+08:00] Converting to base64
+[2026-01-16T11:49:33.691+08:00] screenshotBase64 end
+[2026-01-16T11:50:32.699+08:00] screenshotBase64 begin
+[2026-01-16T11:50:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:50:32.699+08:00] adb takeScreenshot 
+[2026-01-16T11:50:33.172+08:00] adb takeScreenshot  end
+[2026-01-16T11:50:33.172+08:00] adb.takeScreenshot completed
+[2026-01-16T11:50:33.172+08:00] Converting to base64
+[2026-01-16T11:50:33.172+08:00] screenshotBase64 end
+[2026-01-16T11:50:33.180+08:00] screenshotBase64 begin
+[2026-01-16T11:50:33.180+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:50:33.180+08:00] adb takeScreenshot 
+[2026-01-16T11:50:33.661+08:00] adb takeScreenshot  end
+[2026-01-16T11:50:33.661+08:00] adb.takeScreenshot completed
+[2026-01-16T11:50:33.661+08:00] Converting to base64
+[2026-01-16T11:50:33.661+08:00] screenshotBase64 end
+[2026-01-16T11:51:32.698+08:00] screenshotBase64 begin
+[2026-01-16T11:51:32.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:51:32.698+08:00] adb takeScreenshot 
+[2026-01-16T11:51:33.182+08:00] adb takeScreenshot  end
+[2026-01-16T11:51:33.182+08:00] adb.takeScreenshot completed
+[2026-01-16T11:51:33.182+08:00] Converting to base64
+[2026-01-16T11:51:33.183+08:00] screenshotBase64 end
+[2026-01-16T11:51:33.193+08:00] screenshotBase64 begin
+[2026-01-16T11:51:33.193+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:51:33.193+08:00] adb takeScreenshot 
+[2026-01-16T11:51:33.657+08:00] adb takeScreenshot  end
+[2026-01-16T11:51:33.658+08:00] adb.takeScreenshot completed
+[2026-01-16T11:51:33.658+08:00] Converting to base64
+[2026-01-16T11:51:33.658+08:00] screenshotBase64 end
+[2026-01-16T11:52:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:52:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:52:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:52:33.165+08:00] adb takeScreenshot  end
+[2026-01-16T11:52:33.165+08:00] adb.takeScreenshot completed
+[2026-01-16T11:52:33.165+08:00] Converting to base64
+[2026-01-16T11:52:33.165+08:00] screenshotBase64 end
+[2026-01-16T11:52:33.177+08:00] screenshotBase64 begin
+[2026-01-16T11:52:33.177+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:52:33.177+08:00] adb takeScreenshot 
+[2026-01-16T11:52:33.646+08:00] adb takeScreenshot  end
+[2026-01-16T11:52:33.646+08:00] adb.takeScreenshot completed
+[2026-01-16T11:52:33.646+08:00] Converting to base64
+[2026-01-16T11:52:33.647+08:00] screenshotBase64 end
+[2026-01-16T11:53:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:53:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:53:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:53:33.179+08:00] adb takeScreenshot  end
+[2026-01-16T11:53:33.180+08:00] adb.takeScreenshot completed
+[2026-01-16T11:53:33.180+08:00] Converting to base64
+[2026-01-16T11:53:33.180+08:00] screenshotBase64 end
+[2026-01-16T11:53:33.190+08:00] screenshotBase64 begin
+[2026-01-16T11:53:33.191+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:53:33.191+08:00] adb takeScreenshot 
+[2026-01-16T11:53:33.686+08:00] adb takeScreenshot  end
+[2026-01-16T11:53:33.686+08:00] adb.takeScreenshot completed
+[2026-01-16T11:53:33.686+08:00] Converting to base64
+[2026-01-16T11:53:33.687+08:00] screenshotBase64 end
+[2026-01-16T11:54:32.702+08:00] screenshotBase64 begin
+[2026-01-16T11:54:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:54:32.702+08:00] adb takeScreenshot 
+[2026-01-16T11:54:33.189+08:00] adb takeScreenshot  end
+[2026-01-16T11:54:33.189+08:00] adb.takeScreenshot completed
+[2026-01-16T11:54:33.189+08:00] Converting to base64
+[2026-01-16T11:54:33.189+08:00] screenshotBase64 end
+[2026-01-16T11:54:33.200+08:00] screenshotBase64 begin
+[2026-01-16T11:54:33.200+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:54:33.200+08:00] adb takeScreenshot 
+[2026-01-16T11:54:33.677+08:00] adb takeScreenshot  end
+[2026-01-16T11:54:33.677+08:00] adb.takeScreenshot completed
+[2026-01-16T11:54:33.677+08:00] Converting to base64
+[2026-01-16T11:54:33.677+08:00] screenshotBase64 end
+[2026-01-16T11:55:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:55:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:55:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:55:33.180+08:00] adb takeScreenshot  end
+[2026-01-16T11:55:33.180+08:00] adb.takeScreenshot completed
+[2026-01-16T11:55:33.180+08:00] Converting to base64
+[2026-01-16T11:55:33.181+08:00] screenshotBase64 end
+[2026-01-16T11:55:33.191+08:00] screenshotBase64 begin
+[2026-01-16T11:55:33.191+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:55:33.192+08:00] adb takeScreenshot 
+[2026-01-16T11:55:33.677+08:00] adb takeScreenshot  end
+[2026-01-16T11:55:33.677+08:00] adb.takeScreenshot completed
+[2026-01-16T11:55:33.677+08:00] Converting to base64
+[2026-01-16T11:55:33.678+08:00] screenshotBase64 end
+[2026-01-16T11:56:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:56:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:56:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:56:33.247+08:00] adb takeScreenshot  end
+[2026-01-16T11:56:33.247+08:00] adb.takeScreenshot completed
+[2026-01-16T11:56:33.247+08:00] Converting to base64
+[2026-01-16T11:56:33.247+08:00] screenshotBase64 end
+[2026-01-16T11:56:33.257+08:00] screenshotBase64 begin
+[2026-01-16T11:56:33.257+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:56:33.257+08:00] adb takeScreenshot 
+[2026-01-16T11:56:33.757+08:00] adb takeScreenshot  end
+[2026-01-16T11:56:33.757+08:00] adb.takeScreenshot completed
+[2026-01-16T11:56:33.757+08:00] Converting to base64
+[2026-01-16T11:56:33.758+08:00] screenshotBase64 end
+[2026-01-16T11:57:32.701+08:00] screenshotBase64 begin
+[2026-01-16T11:57:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:57:32.701+08:00] adb takeScreenshot 
+[2026-01-16T11:57:33.256+08:00] adb takeScreenshot  end
+[2026-01-16T11:57:33.256+08:00] adb.takeScreenshot completed
+[2026-01-16T11:57:33.256+08:00] Converting to base64
+[2026-01-16T11:57:33.257+08:00] screenshotBase64 end
+[2026-01-16T11:57:33.268+08:00] screenshotBase64 begin
+[2026-01-16T11:57:33.268+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:57:33.268+08:00] adb takeScreenshot 
+[2026-01-16T11:57:33.767+08:00] adb takeScreenshot  end
+[2026-01-16T11:57:33.767+08:00] adb.takeScreenshot completed
+[2026-01-16T11:57:33.767+08:00] Converting to base64
+[2026-01-16T11:57:33.767+08:00] screenshotBase64 end
+[2026-01-16T11:58:32.700+08:00] screenshotBase64 begin
+[2026-01-16T11:58:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:58:32.700+08:00] adb takeScreenshot 
+[2026-01-16T11:58:33.182+08:00] adb takeScreenshot  end
+[2026-01-16T11:58:33.182+08:00] adb.takeScreenshot completed
+[2026-01-16T11:58:33.182+08:00] Converting to base64
+[2026-01-16T11:58:33.183+08:00] screenshotBase64 end
+[2026-01-16T11:58:33.193+08:00] screenshotBase64 begin
+[2026-01-16T11:58:33.194+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:58:33.194+08:00] adb takeScreenshot 
+[2026-01-16T11:58:33.673+08:00] adb takeScreenshot  end
+[2026-01-16T11:58:33.674+08:00] adb.takeScreenshot completed
+[2026-01-16T11:58:33.674+08:00] Converting to base64
+[2026-01-16T11:58:33.674+08:00] screenshotBase64 end
+[2026-01-16T11:59:32.703+08:00] screenshotBase64 begin
+[2026-01-16T11:59:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:59:32.703+08:00] adb takeScreenshot 
+[2026-01-16T11:59:33.299+08:00] adb takeScreenshot  end
+[2026-01-16T11:59:33.299+08:00] adb.takeScreenshot completed
+[2026-01-16T11:59:33.299+08:00] Converting to base64
+[2026-01-16T11:59:33.300+08:00] screenshotBase64 end
+[2026-01-16T11:59:33.311+08:00] screenshotBase64 begin
+[2026-01-16T11:59:33.311+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T11:59:33.311+08:00] adb takeScreenshot 
+[2026-01-16T11:59:33.821+08:00] adb takeScreenshot  end
+[2026-01-16T11:59:33.821+08:00] adb.takeScreenshot completed
+[2026-01-16T11:59:33.821+08:00] Converting to base64
+[2026-01-16T11:59:33.822+08:00] screenshotBase64 end
+[2026-01-16T12:00:32.706+08:00] screenshotBase64 begin
+[2026-01-16T12:00:32.707+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:00:32.707+08:00] adb takeScreenshot 
+[2026-01-16T12:00:33.273+08:00] adb takeScreenshot  end
+[2026-01-16T12:00:33.273+08:00] adb.takeScreenshot completed
+[2026-01-16T12:00:33.273+08:00] Converting to base64
+[2026-01-16T12:00:33.273+08:00] screenshotBase64 end
+[2026-01-16T12:00:33.283+08:00] screenshotBase64 begin
+[2026-01-16T12:00:33.283+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:00:33.284+08:00] adb takeScreenshot 
+[2026-01-16T12:00:33.802+08:00] adb takeScreenshot  end
+[2026-01-16T12:00:33.802+08:00] adb.takeScreenshot completed
+[2026-01-16T12:00:33.802+08:00] Converting to base64
+[2026-01-16T12:00:33.802+08:00] screenshotBase64 end
+[2026-01-16T12:01:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:01:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:01:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:01:33.189+08:00] adb takeScreenshot  end
+[2026-01-16T12:01:33.189+08:00] adb.takeScreenshot completed
+[2026-01-16T12:01:33.189+08:00] Converting to base64
+[2026-01-16T12:01:33.190+08:00] screenshotBase64 end
+[2026-01-16T12:01:33.202+08:00] screenshotBase64 begin
+[2026-01-16T12:01:33.202+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:01:33.202+08:00] adb takeScreenshot 
+[2026-01-16T12:01:33.671+08:00] adb takeScreenshot  end
+[2026-01-16T12:01:33.671+08:00] adb.takeScreenshot completed
+[2026-01-16T12:01:33.671+08:00] Converting to base64
+[2026-01-16T12:01:33.671+08:00] screenshotBase64 end
+[2026-01-16T12:02:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:02:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:02:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:02:33.172+08:00] adb takeScreenshot  end
+[2026-01-16T12:02:33.172+08:00] adb.takeScreenshot completed
+[2026-01-16T12:02:33.172+08:00] Converting to base64
+[2026-01-16T12:02:33.172+08:00] screenshotBase64 end
+[2026-01-16T12:02:33.182+08:00] screenshotBase64 begin
+[2026-01-16T12:02:33.182+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:02:33.182+08:00] adb takeScreenshot 
+[2026-01-16T12:02:33.654+08:00] adb takeScreenshot  end
+[2026-01-16T12:02:33.654+08:00] adb.takeScreenshot completed
+[2026-01-16T12:02:33.654+08:00] Converting to base64
+[2026-01-16T12:02:33.654+08:00] screenshotBase64 end
+[2026-01-16T12:03:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:03:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:03:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:03:33.181+08:00] adb takeScreenshot  end
+[2026-01-16T12:03:33.181+08:00] adb.takeScreenshot completed
+[2026-01-16T12:03:33.181+08:00] Converting to base64
+[2026-01-16T12:03:33.182+08:00] screenshotBase64 end
+[2026-01-16T12:03:33.192+08:00] screenshotBase64 begin
+[2026-01-16T12:03:33.193+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:03:33.193+08:00] adb takeScreenshot 
+[2026-01-16T12:03:33.685+08:00] adb takeScreenshot  end
+[2026-01-16T12:03:33.685+08:00] adb.takeScreenshot completed
+[2026-01-16T12:03:33.685+08:00] Converting to base64
+[2026-01-16T12:03:33.685+08:00] screenshotBase64 end
+[2026-01-16T12:04:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:04:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:04:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:04:33.193+08:00] adb takeScreenshot  end
+[2026-01-16T12:04:33.193+08:00] adb.takeScreenshot completed
+[2026-01-16T12:04:33.193+08:00] Converting to base64
+[2026-01-16T12:04:33.194+08:00] screenshotBase64 end
+[2026-01-16T12:04:33.205+08:00] screenshotBase64 begin
+[2026-01-16T12:04:33.205+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:04:33.205+08:00] adb takeScreenshot 
+[2026-01-16T12:04:33.676+08:00] adb takeScreenshot  end
+[2026-01-16T12:04:33.676+08:00] adb.takeScreenshot completed
+[2026-01-16T12:04:33.676+08:00] Converting to base64
+[2026-01-16T12:04:33.677+08:00] screenshotBase64 end
+[2026-01-16T12:05:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:05:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:05:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:05:33.195+08:00] adb takeScreenshot  end
+[2026-01-16T12:05:33.195+08:00] adb.takeScreenshot completed
+[2026-01-16T12:05:33.195+08:00] Converting to base64
+[2026-01-16T12:05:33.196+08:00] screenshotBase64 end
+[2026-01-16T12:05:33.207+08:00] screenshotBase64 begin
+[2026-01-16T12:05:33.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:05:33.207+08:00] adb takeScreenshot 
+[2026-01-16T12:05:33.684+08:00] adb takeScreenshot  end
+[2026-01-16T12:05:33.684+08:00] adb.takeScreenshot completed
+[2026-01-16T12:05:33.684+08:00] Converting to base64
+[2026-01-16T12:05:33.684+08:00] screenshotBase64 end
+[2026-01-16T12:06:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:06:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:06:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:06:33.187+08:00] adb takeScreenshot  end
+[2026-01-16T12:06:33.187+08:00] adb.takeScreenshot completed
+[2026-01-16T12:06:33.187+08:00] Converting to base64
+[2026-01-16T12:06:33.187+08:00] screenshotBase64 end
+[2026-01-16T12:06:33.198+08:00] screenshotBase64 begin
+[2026-01-16T12:06:33.198+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:06:33.199+08:00] adb takeScreenshot 
+[2026-01-16T12:06:33.702+08:00] adb takeScreenshot  end
+[2026-01-16T12:06:33.702+08:00] adb.takeScreenshot completed
+[2026-01-16T12:06:33.702+08:00] Converting to base64
+[2026-01-16T12:06:33.703+08:00] screenshotBase64 end
+[2026-01-16T12:07:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:07:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:07:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:07:33.191+08:00] adb takeScreenshot  end
+[2026-01-16T12:07:33.191+08:00] adb.takeScreenshot completed
+[2026-01-16T12:07:33.191+08:00] Converting to base64
+[2026-01-16T12:07:33.192+08:00] screenshotBase64 end
+[2026-01-16T12:07:33.203+08:00] screenshotBase64 begin
+[2026-01-16T12:07:33.203+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:07:33.203+08:00] adb takeScreenshot 
+[2026-01-16T12:07:33.691+08:00] adb takeScreenshot  end
+[2026-01-16T12:07:33.691+08:00] adb.takeScreenshot completed
+[2026-01-16T12:07:33.691+08:00] Converting to base64
+[2026-01-16T12:07:33.691+08:00] screenshotBase64 end
+[2026-01-16T12:08:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:08:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:08:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:08:33.175+08:00] adb takeScreenshot  end
+[2026-01-16T12:08:33.175+08:00] adb.takeScreenshot completed
+[2026-01-16T12:08:33.175+08:00] Converting to base64
+[2026-01-16T12:08:33.176+08:00] screenshotBase64 end
+[2026-01-16T12:08:33.183+08:00] screenshotBase64 begin
+[2026-01-16T12:08:33.183+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:08:33.183+08:00] adb takeScreenshot 
+[2026-01-16T12:08:33.646+08:00] adb takeScreenshot  end
+[2026-01-16T12:08:33.646+08:00] adb.takeScreenshot completed
+[2026-01-16T12:08:33.646+08:00] Converting to base64
+[2026-01-16T12:08:33.647+08:00] screenshotBase64 end
+[2026-01-16T12:09:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:09:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:09:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:09:33.191+08:00] adb takeScreenshot  end
+[2026-01-16T12:09:33.191+08:00] adb.takeScreenshot completed
+[2026-01-16T12:09:33.191+08:00] Converting to base64
+[2026-01-16T12:09:33.192+08:00] screenshotBase64 end
+[2026-01-16T12:09:33.202+08:00] screenshotBase64 begin
+[2026-01-16T12:09:33.203+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:09:33.203+08:00] adb takeScreenshot 
+[2026-01-16T12:09:33.668+08:00] adb takeScreenshot  end
+[2026-01-16T12:09:33.668+08:00] adb.takeScreenshot completed
+[2026-01-16T12:09:33.668+08:00] Converting to base64
+[2026-01-16T12:09:33.668+08:00] screenshotBase64 end
+[2026-01-16T12:10:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:10:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:10:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:10:33.195+08:00] adb takeScreenshot  end
+[2026-01-16T12:10:33.195+08:00] adb.takeScreenshot completed
+[2026-01-16T12:10:33.195+08:00] Converting to base64
+[2026-01-16T12:10:33.195+08:00] screenshotBase64 end
+[2026-01-16T12:10:33.206+08:00] screenshotBase64 begin
+[2026-01-16T12:10:33.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:10:33.206+08:00] adb takeScreenshot 
+[2026-01-16T12:10:33.678+08:00] adb takeScreenshot  end
+[2026-01-16T12:10:33.678+08:00] adb.takeScreenshot completed
+[2026-01-16T12:10:33.678+08:00] Converting to base64
+[2026-01-16T12:10:33.679+08:00] screenshotBase64 end
+[2026-01-16T12:11:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:11:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:11:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:11:33.190+08:00] adb takeScreenshot  end
+[2026-01-16T12:11:33.190+08:00] adb.takeScreenshot completed
+[2026-01-16T12:11:33.190+08:00] Converting to base64
+[2026-01-16T12:11:33.190+08:00] screenshotBase64 end
+[2026-01-16T12:11:33.201+08:00] screenshotBase64 begin
+[2026-01-16T12:11:33.201+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:11:33.201+08:00] adb takeScreenshot 
+[2026-01-16T12:11:33.678+08:00] adb takeScreenshot  end
+[2026-01-16T12:11:33.678+08:00] adb.takeScreenshot completed
+[2026-01-16T12:11:33.678+08:00] Converting to base64
+[2026-01-16T12:11:33.679+08:00] screenshotBase64 end
+[2026-01-16T12:12:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:12:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:12:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:12:33.153+08:00] adb takeScreenshot  end
+[2026-01-16T12:12:33.153+08:00] adb.takeScreenshot completed
+[2026-01-16T12:12:33.153+08:00] Converting to base64
+[2026-01-16T12:12:33.153+08:00] screenshotBase64 end
+[2026-01-16T12:12:33.163+08:00] screenshotBase64 begin
+[2026-01-16T12:12:33.163+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:12:33.163+08:00] adb takeScreenshot 
+[2026-01-16T12:12:33.640+08:00] adb takeScreenshot  end
+[2026-01-16T12:12:33.640+08:00] adb.takeScreenshot completed
+[2026-01-16T12:12:33.640+08:00] Converting to base64
+[2026-01-16T12:12:33.641+08:00] screenshotBase64 end
+[2026-01-16T12:13:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:13:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:13:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:13:33.190+08:00] adb takeScreenshot  end
+[2026-01-16T12:13:33.190+08:00] adb.takeScreenshot completed
+[2026-01-16T12:13:33.190+08:00] Converting to base64
+[2026-01-16T12:13:33.190+08:00] screenshotBase64 end
+[2026-01-16T12:13:33.200+08:00] screenshotBase64 begin
+[2026-01-16T12:13:33.200+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:13:33.200+08:00] adb takeScreenshot 
+[2026-01-16T12:13:33.671+08:00] adb takeScreenshot  end
+[2026-01-16T12:13:33.671+08:00] adb.takeScreenshot completed
+[2026-01-16T12:13:33.671+08:00] Converting to base64
+[2026-01-16T12:13:33.671+08:00] screenshotBase64 end
+[2026-01-16T12:14:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:14:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:14:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:14:33.168+08:00] adb takeScreenshot  end
+[2026-01-16T12:14:33.168+08:00] adb.takeScreenshot completed
+[2026-01-16T12:14:33.168+08:00] Converting to base64
+[2026-01-16T12:14:33.168+08:00] screenshotBase64 end
+[2026-01-16T12:14:33.177+08:00] screenshotBase64 begin
+[2026-01-16T12:14:33.177+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:14:33.177+08:00] adb takeScreenshot 
+[2026-01-16T12:14:33.662+08:00] adb takeScreenshot  end
+[2026-01-16T12:14:33.662+08:00] adb.takeScreenshot completed
+[2026-01-16T12:14:33.662+08:00] Converting to base64
+[2026-01-16T12:14:33.663+08:00] screenshotBase64 end
+[2026-01-16T12:15:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:15:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:15:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:15:33.178+08:00] adb takeScreenshot  end
+[2026-01-16T12:15:33.178+08:00] adb.takeScreenshot completed
+[2026-01-16T12:15:33.178+08:00] Converting to base64
+[2026-01-16T12:15:33.178+08:00] screenshotBase64 end
+[2026-01-16T12:15:33.186+08:00] screenshotBase64 begin
+[2026-01-16T12:15:33.186+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:15:33.186+08:00] adb takeScreenshot 
+[2026-01-16T12:15:33.666+08:00] adb takeScreenshot  end
+[2026-01-16T12:15:33.666+08:00] adb.takeScreenshot completed
+[2026-01-16T12:15:33.666+08:00] Converting to base64
+[2026-01-16T12:15:33.667+08:00] screenshotBase64 end
+[2026-01-16T12:16:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:16:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:16:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:16:33.177+08:00] adb takeScreenshot  end
+[2026-01-16T12:16:33.177+08:00] adb.takeScreenshot completed
+[2026-01-16T12:16:33.177+08:00] Converting to base64
+[2026-01-16T12:16:33.178+08:00] screenshotBase64 end
+[2026-01-16T12:16:33.189+08:00] screenshotBase64 begin
+[2026-01-16T12:16:33.189+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:16:33.189+08:00] adb takeScreenshot 
+[2026-01-16T12:16:33.662+08:00] adb takeScreenshot  end
+[2026-01-16T12:16:33.662+08:00] adb.takeScreenshot completed
+[2026-01-16T12:16:33.662+08:00] Converting to base64
+[2026-01-16T12:16:33.663+08:00] screenshotBase64 end
+[2026-01-16T12:17:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:17:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:17:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:17:33.178+08:00] adb takeScreenshot  end
+[2026-01-16T12:17:33.178+08:00] adb.takeScreenshot completed
+[2026-01-16T12:17:33.178+08:00] Converting to base64
+[2026-01-16T12:17:33.178+08:00] screenshotBase64 end
+[2026-01-16T12:17:33.186+08:00] screenshotBase64 begin
+[2026-01-16T12:17:33.186+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:17:33.186+08:00] adb takeScreenshot 
+[2026-01-16T12:17:33.647+08:00] adb takeScreenshot  end
+[2026-01-16T12:17:33.647+08:00] adb.takeScreenshot completed
+[2026-01-16T12:17:33.647+08:00] Converting to base64
+[2026-01-16T12:17:33.647+08:00] screenshotBase64 end
+[2026-01-16T12:18:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:18:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:18:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:18:33.186+08:00] adb takeScreenshot  end
+[2026-01-16T12:18:33.186+08:00] adb.takeScreenshot completed
+[2026-01-16T12:18:33.186+08:00] Converting to base64
+[2026-01-16T12:18:33.187+08:00] screenshotBase64 end
+[2026-01-16T12:18:33.194+08:00] screenshotBase64 begin
+[2026-01-16T12:18:33.195+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:18:33.195+08:00] adb takeScreenshot 
+[2026-01-16T12:18:33.692+08:00] adb takeScreenshot  end
+[2026-01-16T12:18:33.692+08:00] adb.takeScreenshot completed
+[2026-01-16T12:18:33.692+08:00] Converting to base64
+[2026-01-16T12:18:33.692+08:00] screenshotBase64 end
+[2026-01-16T12:19:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:19:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:19:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:19:33.171+08:00] adb takeScreenshot  end
+[2026-01-16T12:19:33.171+08:00] adb.takeScreenshot completed
+[2026-01-16T12:19:33.171+08:00] Converting to base64
+[2026-01-16T12:19:33.171+08:00] screenshotBase64 end
+[2026-01-16T12:19:33.181+08:00] screenshotBase64 begin
+[2026-01-16T12:19:33.181+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:19:33.181+08:00] adb takeScreenshot 
+[2026-01-16T12:19:33.650+08:00] adb takeScreenshot  end
+[2026-01-16T12:19:33.650+08:00] adb.takeScreenshot completed
+[2026-01-16T12:19:33.650+08:00] Converting to base64
+[2026-01-16T12:19:33.651+08:00] screenshotBase64 end
+[2026-01-16T12:20:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:20:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:20:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:20:33.188+08:00] adb takeScreenshot  end
+[2026-01-16T12:20:33.188+08:00] adb.takeScreenshot completed
+[2026-01-16T12:20:33.188+08:00] Converting to base64
+[2026-01-16T12:20:33.188+08:00] screenshotBase64 end
+[2026-01-16T12:20:33.199+08:00] screenshotBase64 begin
+[2026-01-16T12:20:33.199+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:20:33.199+08:00] adb takeScreenshot 
+[2026-01-16T12:20:33.718+08:00] adb takeScreenshot  end
+[2026-01-16T12:20:33.719+08:00] adb.takeScreenshot completed
+[2026-01-16T12:20:33.719+08:00] Converting to base64
+[2026-01-16T12:20:33.719+08:00] screenshotBase64 end
+[2026-01-16T12:21:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:21:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:21:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:21:33.194+08:00] adb takeScreenshot  end
+[2026-01-16T12:21:33.194+08:00] adb.takeScreenshot completed
+[2026-01-16T12:21:33.194+08:00] Converting to base64
+[2026-01-16T12:21:33.195+08:00] screenshotBase64 end
+[2026-01-16T12:21:33.204+08:00] screenshotBase64 begin
+[2026-01-16T12:21:33.205+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:21:33.205+08:00] adb takeScreenshot 
+[2026-01-16T12:21:33.704+08:00] adb takeScreenshot  end
+[2026-01-16T12:21:33.704+08:00] adb.takeScreenshot completed
+[2026-01-16T12:21:33.704+08:00] Converting to base64
+[2026-01-16T12:21:33.704+08:00] screenshotBase64 end
+[2026-01-16T12:22:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:22:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:22:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:22:33.178+08:00] adb takeScreenshot  end
+[2026-01-16T12:22:33.178+08:00] adb.takeScreenshot completed
+[2026-01-16T12:22:33.178+08:00] Converting to base64
+[2026-01-16T12:22:33.178+08:00] screenshotBase64 end
+[2026-01-16T12:22:33.189+08:00] screenshotBase64 begin
+[2026-01-16T12:22:33.189+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:22:33.189+08:00] adb takeScreenshot 
+[2026-01-16T12:22:33.658+08:00] adb takeScreenshot  end
+[2026-01-16T12:22:33.658+08:00] adb.takeScreenshot completed
+[2026-01-16T12:22:33.658+08:00] Converting to base64
+[2026-01-16T12:22:33.659+08:00] screenshotBase64 end
+[2026-01-16T12:23:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:23:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:23:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:23:33.199+08:00] adb takeScreenshot  end
+[2026-01-16T12:23:33.199+08:00] adb.takeScreenshot completed
+[2026-01-16T12:23:33.199+08:00] Converting to base64
+[2026-01-16T12:23:33.199+08:00] screenshotBase64 end
+[2026-01-16T12:23:33.210+08:00] screenshotBase64 begin
+[2026-01-16T12:23:33.210+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:23:33.210+08:00] adb takeScreenshot 
+[2026-01-16T12:23:33.708+08:00] adb takeScreenshot  end
+[2026-01-16T12:23:33.708+08:00] adb.takeScreenshot completed
+[2026-01-16T12:23:33.708+08:00] Converting to base64
+[2026-01-16T12:23:33.709+08:00] screenshotBase64 end
+[2026-01-16T12:24:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:24:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:24:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:24:33.174+08:00] adb takeScreenshot  end
+[2026-01-16T12:24:33.174+08:00] adb.takeScreenshot completed
+[2026-01-16T12:24:33.174+08:00] Converting to base64
+[2026-01-16T12:24:33.174+08:00] screenshotBase64 end
+[2026-01-16T12:24:33.185+08:00] screenshotBase64 begin
+[2026-01-16T12:24:33.185+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:24:33.185+08:00] adb takeScreenshot 
+[2026-01-16T12:24:33.677+08:00] adb takeScreenshot  end
+[2026-01-16T12:24:33.677+08:00] adb.takeScreenshot completed
+[2026-01-16T12:24:33.677+08:00] Converting to base64
+[2026-01-16T12:24:33.677+08:00] screenshotBase64 end
+[2026-01-16T12:25:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:25:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:25:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:25:33.176+08:00] adb takeScreenshot  end
+[2026-01-16T12:25:33.176+08:00] adb.takeScreenshot completed
+[2026-01-16T12:25:33.176+08:00] Converting to base64
+[2026-01-16T12:25:33.177+08:00] screenshotBase64 end
+[2026-01-16T12:25:33.188+08:00] screenshotBase64 begin
+[2026-01-16T12:25:33.188+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:25:33.188+08:00] adb takeScreenshot 
+[2026-01-16T12:25:33.675+08:00] adb takeScreenshot  end
+[2026-01-16T12:25:33.676+08:00] adb.takeScreenshot completed
+[2026-01-16T12:25:33.676+08:00] Converting to base64
+[2026-01-16T12:25:33.676+08:00] screenshotBase64 end
+[2026-01-16T12:26:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:26:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:26:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:26:33.189+08:00] adb takeScreenshot  end
+[2026-01-16T12:26:33.189+08:00] adb.takeScreenshot completed
+[2026-01-16T12:26:33.189+08:00] Converting to base64
+[2026-01-16T12:26:33.190+08:00] screenshotBase64 end
+[2026-01-16T12:26:33.199+08:00] screenshotBase64 begin
+[2026-01-16T12:26:33.200+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:26:33.200+08:00] adb takeScreenshot 
+[2026-01-16T12:26:33.678+08:00] adb takeScreenshot  end
+[2026-01-16T12:26:33.678+08:00] adb.takeScreenshot completed
+[2026-01-16T12:26:33.678+08:00] Converting to base64
+[2026-01-16T12:26:33.679+08:00] screenshotBase64 end
+[2026-01-16T12:27:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:27:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:27:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:27:33.186+08:00] adb takeScreenshot  end
+[2026-01-16T12:27:33.186+08:00] adb.takeScreenshot completed
+[2026-01-16T12:27:33.186+08:00] Converting to base64
+[2026-01-16T12:27:33.186+08:00] screenshotBase64 end
+[2026-01-16T12:27:33.194+08:00] screenshotBase64 begin
+[2026-01-16T12:27:33.195+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:27:33.195+08:00] adb takeScreenshot 
+[2026-01-16T12:27:33.690+08:00] adb takeScreenshot  end
+[2026-01-16T12:27:33.690+08:00] adb.takeScreenshot completed
+[2026-01-16T12:27:33.690+08:00] Converting to base64
+[2026-01-16T12:27:33.691+08:00] screenshotBase64 end
+[2026-01-16T12:28:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:28:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:28:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:28:33.196+08:00] adb takeScreenshot  end
+[2026-01-16T12:28:33.197+08:00] adb.takeScreenshot completed
+[2026-01-16T12:28:33.197+08:00] Converting to base64
+[2026-01-16T12:28:33.197+08:00] screenshotBase64 end
+[2026-01-16T12:28:33.205+08:00] screenshotBase64 begin
+[2026-01-16T12:28:33.205+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:28:33.205+08:00] adb takeScreenshot 
+[2026-01-16T12:28:33.672+08:00] adb takeScreenshot  end
+[2026-01-16T12:28:33.672+08:00] adb.takeScreenshot completed
+[2026-01-16T12:28:33.672+08:00] Converting to base64
+[2026-01-16T12:28:33.672+08:00] screenshotBase64 end
+[2026-01-16T12:29:32.703+08:00] screenshotBase64 begin
+[2026-01-16T12:29:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:29:32.703+08:00] adb takeScreenshot 
+[2026-01-16T12:29:33.449+08:00] adb takeScreenshot  end
+[2026-01-16T12:29:33.449+08:00] adb.takeScreenshot completed
+[2026-01-16T12:29:33.449+08:00] Converting to base64
+[2026-01-16T12:29:33.449+08:00] screenshotBase64 end
+[2026-01-16T12:29:33.467+08:00] screenshotBase64 begin
+[2026-01-16T12:29:33.467+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:29:33.467+08:00] adb takeScreenshot 
+[2026-01-16T12:29:34.215+08:00] adb takeScreenshot  end
+[2026-01-16T12:29:34.215+08:00] adb.takeScreenshot completed
+[2026-01-16T12:29:34.215+08:00] Converting to base64
+[2026-01-16T12:29:34.216+08:00] screenshotBase64 end
+[2026-01-16T12:30:32.706+08:00] screenshotBase64 begin
+[2026-01-16T12:30:32.707+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:30:32.707+08:00] adb takeScreenshot 
+[2026-01-16T12:30:33.485+08:00] adb takeScreenshot  end
+[2026-01-16T12:30:33.485+08:00] adb.takeScreenshot completed
+[2026-01-16T12:30:33.485+08:00] Converting to base64
+[2026-01-16T12:30:33.486+08:00] screenshotBase64 end
+[2026-01-16T12:30:33.504+08:00] screenshotBase64 begin
+[2026-01-16T12:30:33.504+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:30:33.504+08:00] adb takeScreenshot 
+[2026-01-16T12:30:34.303+08:00] adb takeScreenshot  end
+[2026-01-16T12:30:34.303+08:00] adb.takeScreenshot completed
+[2026-01-16T12:30:34.303+08:00] Converting to base64
+[2026-01-16T12:30:34.304+08:00] screenshotBase64 end
+[2026-01-16T12:31:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:31:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:31:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:31:33.461+08:00] adb takeScreenshot  end
+[2026-01-16T12:31:33.461+08:00] adb.takeScreenshot completed
+[2026-01-16T12:31:33.461+08:00] Converting to base64
+[2026-01-16T12:31:33.462+08:00] screenshotBase64 end
+[2026-01-16T12:31:33.481+08:00] screenshotBase64 begin
+[2026-01-16T12:31:33.481+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:31:33.481+08:00] adb takeScreenshot 
+[2026-01-16T12:31:34.236+08:00] adb takeScreenshot  end
+[2026-01-16T12:31:34.237+08:00] adb.takeScreenshot completed
+[2026-01-16T12:31:34.237+08:00] Converting to base64
+[2026-01-16T12:31:34.237+08:00] screenshotBase64 end
+[2026-01-16T12:32:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:32:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:32:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:32:33.484+08:00] adb takeScreenshot  end
+[2026-01-16T12:32:33.484+08:00] adb.takeScreenshot completed
+[2026-01-16T12:32:33.484+08:00] Converting to base64
+[2026-01-16T12:32:33.485+08:00] screenshotBase64 end
+[2026-01-16T12:32:33.502+08:00] screenshotBase64 begin
+[2026-01-16T12:32:33.503+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:32:33.503+08:00] adb takeScreenshot 
+[2026-01-16T12:32:34.291+08:00] adb takeScreenshot  end
+[2026-01-16T12:32:34.291+08:00] adb.takeScreenshot completed
+[2026-01-16T12:32:34.291+08:00] Converting to base64
+[2026-01-16T12:32:34.291+08:00] screenshotBase64 end
+[2026-01-16T12:33:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:33:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:33:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:33:33.486+08:00] adb takeScreenshot  end
+[2026-01-16T12:33:33.486+08:00] adb.takeScreenshot completed
+[2026-01-16T12:33:33.486+08:00] Converting to base64
+[2026-01-16T12:33:33.486+08:00] screenshotBase64 end
+[2026-01-16T12:33:33.501+08:00] screenshotBase64 begin
+[2026-01-16T12:33:33.502+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:33:33.502+08:00] adb takeScreenshot 
+[2026-01-16T12:33:34.351+08:00] adb takeScreenshot  end
+[2026-01-16T12:33:34.351+08:00] adb.takeScreenshot completed
+[2026-01-16T12:33:34.351+08:00] Converting to base64
+[2026-01-16T12:33:34.351+08:00] screenshotBase64 end
+[2026-01-16T12:34:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:34:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:34:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:34:33.445+08:00] adb takeScreenshot  end
+[2026-01-16T12:34:33.445+08:00] adb.takeScreenshot completed
+[2026-01-16T12:34:33.445+08:00] Converting to base64
+[2026-01-16T12:34:33.446+08:00] screenshotBase64 end
+[2026-01-16T12:34:33.467+08:00] screenshotBase64 begin
+[2026-01-16T12:34:33.467+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:34:33.467+08:00] adb takeScreenshot 
+[2026-01-16T12:34:34.230+08:00] adb takeScreenshot  end
+[2026-01-16T12:34:34.231+08:00] adb.takeScreenshot completed
+[2026-01-16T12:34:34.231+08:00] Converting to base64
+[2026-01-16T12:34:34.231+08:00] screenshotBase64 end
+[2026-01-16T12:35:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:35:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:35:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:35:33.446+08:00] adb takeScreenshot  end
+[2026-01-16T12:35:33.446+08:00] adb.takeScreenshot completed
+[2026-01-16T12:35:33.446+08:00] Converting to base64
+[2026-01-16T12:35:33.447+08:00] screenshotBase64 end
+[2026-01-16T12:35:33.466+08:00] screenshotBase64 begin
+[2026-01-16T12:35:33.466+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:35:33.466+08:00] adb takeScreenshot 
+[2026-01-16T12:35:34.225+08:00] adb takeScreenshot  end
+[2026-01-16T12:35:34.225+08:00] adb.takeScreenshot completed
+[2026-01-16T12:35:34.225+08:00] Converting to base64
+[2026-01-16T12:35:34.226+08:00] screenshotBase64 end
+[2026-01-16T12:36:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:36:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:36:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:36:33.459+08:00] adb takeScreenshot  end
+[2026-01-16T12:36:33.459+08:00] adb.takeScreenshot completed
+[2026-01-16T12:36:33.459+08:00] Converting to base64
+[2026-01-16T12:36:33.460+08:00] screenshotBase64 end
+[2026-01-16T12:36:33.480+08:00] screenshotBase64 begin
+[2026-01-16T12:36:33.480+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:36:33.480+08:00] adb takeScreenshot 
+[2026-01-16T12:36:34.239+08:00] adb takeScreenshot  end
+[2026-01-16T12:36:34.239+08:00] adb.takeScreenshot completed
+[2026-01-16T12:36:34.239+08:00] Converting to base64
+[2026-01-16T12:36:34.239+08:00] screenshotBase64 end
+[2026-01-16T12:37:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:37:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:37:32.700+08:00] adb takeScreenshot 
+[2026-01-16T12:37:33.441+08:00] adb takeScreenshot  end
+[2026-01-16T12:37:33.441+08:00] adb.takeScreenshot completed
+[2026-01-16T12:37:33.441+08:00] Converting to base64
+[2026-01-16T12:37:33.442+08:00] screenshotBase64 end
+[2026-01-16T12:37:33.457+08:00] screenshotBase64 begin
+[2026-01-16T12:37:33.457+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:37:33.457+08:00] adb takeScreenshot 
+[2026-01-16T12:37:34.267+08:00] adb takeScreenshot  end
+[2026-01-16T12:37:34.268+08:00] adb.takeScreenshot completed
+[2026-01-16T12:37:34.268+08:00] Converting to base64
+[2026-01-16T12:37:34.268+08:00] screenshotBase64 end
+[2026-01-16T12:38:32.698+08:00] screenshotBase64 begin
+[2026-01-16T12:38:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:38:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:38:33.420+08:00] adb takeScreenshot  end
+[2026-01-16T12:38:33.420+08:00] adb.takeScreenshot completed
+[2026-01-16T12:38:33.420+08:00] Converting to base64
+[2026-01-16T12:38:33.421+08:00] screenshotBase64 end
+[2026-01-16T12:38:33.706+08:00] screenshotBase64 begin
+[2026-01-16T12:38:33.707+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:38:33.707+08:00] adb takeScreenshot 
+[2026-01-16T12:38:34.464+08:00] adb takeScreenshot  end
+[2026-01-16T12:38:34.464+08:00] adb.takeScreenshot completed
+[2026-01-16T12:38:34.464+08:00] Converting to base64
+[2026-01-16T12:38:34.464+08:00] screenshotBase64 end
+[2026-01-16T12:39:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:39:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:39:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:39:33.444+08:00] adb takeScreenshot  end
+[2026-01-16T12:39:33.444+08:00] adb.takeScreenshot completed
+[2026-01-16T12:39:33.444+08:00] Converting to base64
+[2026-01-16T12:39:33.445+08:00] screenshotBase64 end
+[2026-01-16T12:39:33.463+08:00] screenshotBase64 begin
+[2026-01-16T12:39:33.463+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:39:33.463+08:00] adb takeScreenshot 
+[2026-01-16T12:39:34.219+08:00] adb takeScreenshot  end
+[2026-01-16T12:39:34.219+08:00] adb.takeScreenshot completed
+[2026-01-16T12:39:34.219+08:00] Converting to base64
+[2026-01-16T12:39:34.220+08:00] screenshotBase64 end
+[2026-01-16T12:40:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:40:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:40:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:40:33.459+08:00] adb takeScreenshot  end
+[2026-01-16T12:40:33.459+08:00] adb.takeScreenshot completed
+[2026-01-16T12:40:33.459+08:00] Converting to base64
+[2026-01-16T12:40:33.460+08:00] screenshotBase64 end
+[2026-01-16T12:40:33.480+08:00] screenshotBase64 begin
+[2026-01-16T12:40:33.480+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:40:33.480+08:00] adb takeScreenshot 
+[2026-01-16T12:40:34.247+08:00] adb takeScreenshot  end
+[2026-01-16T12:40:34.247+08:00] adb.takeScreenshot completed
+[2026-01-16T12:40:34.247+08:00] Converting to base64
+[2026-01-16T12:40:34.248+08:00] screenshotBase64 end
+[2026-01-16T12:41:32.701+08:00] screenshotBase64 begin
+[2026-01-16T12:41:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:41:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:41:33.441+08:00] adb takeScreenshot  end
+[2026-01-16T12:41:33.441+08:00] adb.takeScreenshot completed
+[2026-01-16T12:41:33.441+08:00] Converting to base64
+[2026-01-16T12:41:33.442+08:00] screenshotBase64 end
+[2026-01-16T12:41:33.485+08:00] screenshotBase64 begin
+[2026-01-16T12:41:33.485+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:41:33.485+08:00] adb takeScreenshot 
+[2026-01-16T12:41:34.244+08:00] adb takeScreenshot  end
+[2026-01-16T12:41:34.244+08:00] adb.takeScreenshot completed
+[2026-01-16T12:41:34.244+08:00] Converting to base64
+[2026-01-16T12:41:34.244+08:00] screenshotBase64 end
+[2026-01-16T12:42:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:42:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:42:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:42:33.447+08:00] adb takeScreenshot  end
+[2026-01-16T12:42:33.447+08:00] adb.takeScreenshot completed
+[2026-01-16T12:42:33.447+08:00] Converting to base64
+[2026-01-16T12:42:33.447+08:00] screenshotBase64 end
+[2026-01-16T12:42:33.466+08:00] screenshotBase64 begin
+[2026-01-16T12:42:33.466+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:42:33.466+08:00] adb takeScreenshot 
+[2026-01-16T12:42:34.215+08:00] adb takeScreenshot  end
+[2026-01-16T12:42:34.215+08:00] adb.takeScreenshot completed
+[2026-01-16T12:42:34.215+08:00] Converting to base64
+[2026-01-16T12:42:34.215+08:00] screenshotBase64 end
+[2026-01-16T12:43:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:43:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:43:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:43:33.466+08:00] adb takeScreenshot  end
+[2026-01-16T12:43:33.466+08:00] adb.takeScreenshot completed
+[2026-01-16T12:43:33.466+08:00] Converting to base64
+[2026-01-16T12:43:33.466+08:00] screenshotBase64 end
+[2026-01-16T12:43:33.483+08:00] screenshotBase64 begin
+[2026-01-16T12:43:33.483+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:43:33.483+08:00] adb takeScreenshot 
+[2026-01-16T12:43:34.267+08:00] adb takeScreenshot  end
+[2026-01-16T12:43:34.267+08:00] adb.takeScreenshot completed
+[2026-01-16T12:43:34.267+08:00] Converting to base64
+[2026-01-16T12:43:34.268+08:00] screenshotBase64 end
+[2026-01-16T12:44:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:44:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:44:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:44:33.431+08:00] adb takeScreenshot  end
+[2026-01-16T12:44:33.431+08:00] adb.takeScreenshot completed
+[2026-01-16T12:44:33.431+08:00] Converting to base64
+[2026-01-16T12:44:33.432+08:00] screenshotBase64 end
+[2026-01-16T12:44:33.450+08:00] screenshotBase64 begin
+[2026-01-16T12:44:33.450+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:44:33.450+08:00] adb takeScreenshot 
+[2026-01-16T12:44:34.200+08:00] adb takeScreenshot  end
+[2026-01-16T12:44:34.201+08:00] adb.takeScreenshot completed
+[2026-01-16T12:44:34.201+08:00] Converting to base64
+[2026-01-16T12:44:34.201+08:00] screenshotBase64 end
+[2026-01-16T12:45:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:45:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:45:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:45:33.424+08:00] adb takeScreenshot  end
+[2026-01-16T12:45:33.424+08:00] adb.takeScreenshot completed
+[2026-01-16T12:45:33.424+08:00] Converting to base64
+[2026-01-16T12:45:33.425+08:00] screenshotBase64 end
+[2026-01-16T12:45:33.445+08:00] screenshotBase64 begin
+[2026-01-16T12:45:33.445+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:45:33.445+08:00] adb takeScreenshot 
+[2026-01-16T12:45:34.207+08:00] adb takeScreenshot  end
+[2026-01-16T12:45:34.207+08:00] adb.takeScreenshot completed
+[2026-01-16T12:45:34.207+08:00] Converting to base64
+[2026-01-16T12:45:34.207+08:00] screenshotBase64 end
+[2026-01-16T12:46:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:46:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:46:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:46:33.453+08:00] adb takeScreenshot  end
+[2026-01-16T12:46:33.453+08:00] adb.takeScreenshot completed
+[2026-01-16T12:46:33.453+08:00] Converting to base64
+[2026-01-16T12:46:33.453+08:00] screenshotBase64 end
+[2026-01-16T12:46:33.471+08:00] screenshotBase64 begin
+[2026-01-16T12:46:33.471+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:46:33.471+08:00] adb takeScreenshot 
+[2026-01-16T12:46:34.225+08:00] adb takeScreenshot  end
+[2026-01-16T12:46:34.225+08:00] adb.takeScreenshot completed
+[2026-01-16T12:46:34.225+08:00] Converting to base64
+[2026-01-16T12:46:34.226+08:00] screenshotBase64 end
+[2026-01-16T12:47:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:47:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:47:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:47:33.476+08:00] adb takeScreenshot  end
+[2026-01-16T12:47:33.476+08:00] adb.takeScreenshot completed
+[2026-01-16T12:47:33.476+08:00] Converting to base64
+[2026-01-16T12:47:33.477+08:00] screenshotBase64 end
+[2026-01-16T12:47:33.495+08:00] screenshotBase64 begin
+[2026-01-16T12:47:33.495+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:47:33.495+08:00] adb takeScreenshot 
+[2026-01-16T12:47:34.332+08:00] adb takeScreenshot  end
+[2026-01-16T12:47:34.332+08:00] adb.takeScreenshot completed
+[2026-01-16T12:47:34.332+08:00] Converting to base64
+[2026-01-16T12:47:34.333+08:00] screenshotBase64 end
+[2026-01-16T12:48:32.700+08:00] screenshotBase64 begin
+[2026-01-16T12:48:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:32.701+08:00] adb takeScreenshot 
+[2026-01-16T12:48:33.475+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:33.475+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:33.476+08:00] Converting to base64
+[2026-01-16T12:48:33.476+08:00] screenshotBase64 end
+[2026-01-16T12:48:33.495+08:00] screenshotBase64 begin
+[2026-01-16T12:48:33.495+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:33.495+08:00] adb takeScreenshot 
+[2026-01-16T12:48:34.264+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:34.264+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:34.264+08:00] Converting to base64
+[2026-01-16T12:48:34.265+08:00] screenshotBase64 end
+[2026-01-16T12:48:39.001+08:00] screenshotBase64 begin
+[2026-01-16T12:48:39.001+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:39.001+08:00] adb takeScreenshot 
+[2026-01-16T12:48:39.937+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:39.937+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:39.937+08:00] Converting to base64
+[2026-01-16T12:48:39.938+08:00] screenshotBase64 end
+[2026-01-16T12:48:39.969+08:00] screenshotBase64 begin
+[2026-01-16T12:48:39.969+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:39.969+08:00] adb takeScreenshot 
+[2026-01-16T12:48:40.779+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:40.779+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:40.779+08:00] Converting to base64
+[2026-01-16T12:48:40.780+08:00] screenshotBase64 end
+[2026-01-16T12:48:44.704+08:00] screenshotBase64 begin
+[2026-01-16T12:48:44.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:44.704+08:00] adb takeScreenshot 
+[2026-01-16T12:48:45.496+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:45.496+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:45.497+08:00] Converting to base64
+[2026-01-16T12:48:45.497+08:00] screenshotBase64 end
+[2026-01-16T12:48:49.702+08:00] screenshotBase64 begin
+[2026-01-16T12:48:49.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:49.702+08:00] adb takeScreenshot 
+[2026-01-16T12:48:51.307+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:51.307+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:51.307+08:00] Converting to base64
+[2026-01-16T12:48:51.308+08:00] screenshotBase64 end
+[2026-01-16T12:48:54.698+08:00] screenshotBase64 begin
+[2026-01-16T12:48:54.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:54.699+08:00] adb takeScreenshot 
+[2026-01-16T12:48:55.516+08:00] adb takeScreenshot  end
+[2026-01-16T12:48:55.516+08:00] adb.takeScreenshot completed
+[2026-01-16T12:48:55.516+08:00] Converting to base64
+[2026-01-16T12:48:55.517+08:00] screenshotBase64 end
+[2026-01-16T12:48:59.700+08:00] screenshotBase64 begin
+[2026-01-16T12:48:59.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:48:59.700+08:00] adb takeScreenshot 
+[2026-01-16T12:49:00.454+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:00.454+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:00.454+08:00] Converting to base64
+[2026-01-16T12:49:00.455+08:00] screenshotBase64 end
+[2026-01-16T12:49:04.700+08:00] screenshotBase64 begin
+[2026-01-16T12:49:04.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:04.700+08:00] adb takeScreenshot 
+[2026-01-16T12:49:05.500+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:05.500+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:05.500+08:00] Converting to base64
+[2026-01-16T12:49:05.501+08:00] screenshotBase64 end
+[2026-01-16T12:49:09.704+08:00] screenshotBase64 begin
+[2026-01-16T12:49:09.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:09.704+08:00] adb takeScreenshot 
+[2026-01-16T12:49:10.480+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:10.480+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:10.480+08:00] Converting to base64
+[2026-01-16T12:49:10.480+08:00] screenshotBase64 end
+[2026-01-16T12:49:14.698+08:00] screenshotBase64 begin
+[2026-01-16T12:49:14.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:14.698+08:00] adb takeScreenshot 
+[2026-01-16T12:49:15.564+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:15.564+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:15.564+08:00] Converting to base64
+[2026-01-16T12:49:15.565+08:00] screenshotBase64 end
+[2026-01-16T12:49:19.699+08:00] screenshotBase64 begin
+[2026-01-16T12:49:19.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:19.699+08:00] adb takeScreenshot 
+[2026-01-16T12:49:20.455+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:20.456+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:20.456+08:00] Converting to base64
+[2026-01-16T12:49:20.456+08:00] screenshotBase64 end
+[2026-01-16T12:49:24.207+08:00] screenshotBase64 begin
+[2026-01-16T12:49:24.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:24.207+08:00] adb takeScreenshot 
+[2026-01-16T12:49:24.990+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:24.990+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:24.990+08:00] Converting to base64
+[2026-01-16T12:49:24.990+08:00] screenshotBase64 end
+[2026-01-16T12:49:29.207+08:00] screenshotBase64 begin
+[2026-01-16T12:49:29.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:29.207+08:00] adb takeScreenshot 
+[2026-01-16T12:49:29.981+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:29.981+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:29.981+08:00] Converting to base64
+[2026-01-16T12:49:29.981+08:00] screenshotBase64 end
+[2026-01-16T12:49:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:49:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:49:33.454+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:33.454+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:33.454+08:00] Converting to base64
+[2026-01-16T12:49:33.455+08:00] screenshotBase64 end
+[2026-01-16T12:49:34.207+08:00] screenshotBase64 begin
+[2026-01-16T12:49:34.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:34.207+08:00] adb takeScreenshot 
+[2026-01-16T12:49:34.963+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:34.963+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:34.963+08:00] Converting to base64
+[2026-01-16T12:49:34.964+08:00] screenshotBase64 end
+[2026-01-16T12:49:39.209+08:00] screenshotBase64 begin
+[2026-01-16T12:49:39.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:39.209+08:00] adb takeScreenshot 
+[2026-01-16T12:49:40.026+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:40.026+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:40.026+08:00] Converting to base64
+[2026-01-16T12:49:40.027+08:00] screenshotBase64 end
+[2026-01-16T12:49:44.207+08:00] screenshotBase64 begin
+[2026-01-16T12:49:44.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:44.208+08:00] adb takeScreenshot 
+[2026-01-16T12:49:45.046+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:45.046+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:45.046+08:00] Converting to base64
+[2026-01-16T12:49:45.046+08:00] screenshotBase64 end
+[2026-01-16T12:49:45.524+08:00] screenshotBase64 begin
+[2026-01-16T12:49:45.524+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:45.524+08:00] adb takeScreenshot 
+[2026-01-16T12:49:46.339+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:46.339+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:46.339+08:00] Converting to base64
+[2026-01-16T12:49:46.340+08:00] screenshotBase64 end
+[2026-01-16T12:49:46.734+08:00] screenshotBase64 begin
+[2026-01-16T12:49:46.734+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:46.734+08:00] adb takeScreenshot 
+[2026-01-16T12:49:47.524+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:47.524+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:47.524+08:00] Converting to base64
+[2026-01-16T12:49:47.525+08:00] screenshotBase64 end
+[2026-01-16T12:49:49.700+08:00] screenshotBase64 begin
+[2026-01-16T12:49:49.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:49.700+08:00] adb takeScreenshot 
+[2026-01-16T12:49:50.476+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:50.476+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:50.476+08:00] Converting to base64
+[2026-01-16T12:49:50.477+08:00] screenshotBase64 end
+[2026-01-16T12:49:54.697+08:00] screenshotBase64 begin
+[2026-01-16T12:49:54.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:54.697+08:00] adb takeScreenshot 
+[2026-01-16T12:49:55.483+08:00] adb takeScreenshot  end
+[2026-01-16T12:49:55.483+08:00] adb.takeScreenshot completed
+[2026-01-16T12:49:55.483+08:00] Converting to base64
+[2026-01-16T12:49:55.484+08:00] screenshotBase64 end
+[2026-01-16T12:49:59.699+08:00] screenshotBase64 begin
+[2026-01-16T12:49:59.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:49:59.699+08:00] adb takeScreenshot 
+[2026-01-16T12:50:00.489+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:00.489+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:00.490+08:00] Converting to base64
+[2026-01-16T12:50:00.490+08:00] screenshotBase64 end
+[2026-01-16T12:50:04.700+08:00] screenshotBase64 begin
+[2026-01-16T12:50:04.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:04.700+08:00] adb takeScreenshot 
+[2026-01-16T12:50:05.458+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:05.458+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:05.458+08:00] Converting to base64
+[2026-01-16T12:50:05.459+08:00] screenshotBase64 end
+[2026-01-16T12:50:09.699+08:00] screenshotBase64 begin
+[2026-01-16T12:50:09.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:09.699+08:00] adb takeScreenshot 
+[2026-01-16T12:50:10.469+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:10.470+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:10.470+08:00] Converting to base64
+[2026-01-16T12:50:10.471+08:00] screenshotBase64 end
+[2026-01-16T12:50:14.697+08:00] screenshotBase64 begin
+[2026-01-16T12:50:14.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:14.697+08:00] adb takeScreenshot 
+[2026-01-16T12:50:15.452+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:15.452+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:15.452+08:00] Converting to base64
+[2026-01-16T12:50:15.452+08:00] screenshotBase64 end
+[2026-01-16T12:50:19.700+08:00] screenshotBase64 begin
+[2026-01-16T12:50:19.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:19.700+08:00] adb takeScreenshot 
+[2026-01-16T12:50:20.498+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:20.498+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:20.498+08:00] Converting to base64
+[2026-01-16T12:50:20.499+08:00] screenshotBase64 end
+[2026-01-16T12:50:24.698+08:00] screenshotBase64 begin
+[2026-01-16T12:50:24.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:24.698+08:00] adb takeScreenshot 
+[2026-01-16T12:50:25.484+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:25.484+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:25.484+08:00] Converting to base64
+[2026-01-16T12:50:25.485+08:00] screenshotBase64 end
+[2026-01-16T12:50:29.697+08:00] screenshotBase64 begin
+[2026-01-16T12:50:29.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:29.697+08:00] adb takeScreenshot 
+[2026-01-16T12:50:30.459+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:30.459+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:30.459+08:00] Converting to base64
+[2026-01-16T12:50:30.460+08:00] screenshotBase64 end
+[2026-01-16T12:50:34.697+08:00] screenshotBase64 begin
+[2026-01-16T12:50:34.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:34.697+08:00] adb takeScreenshot 
+[2026-01-16T12:50:35.481+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:35.482+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:35.482+08:00] Converting to base64
+[2026-01-16T12:50:35.482+08:00] screenshotBase64 end
+[2026-01-16T12:50:39.699+08:00] screenshotBase64 begin
+[2026-01-16T12:50:39.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:39.700+08:00] adb takeScreenshot 
+[2026-01-16T12:50:40.502+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:40.502+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:40.502+08:00] Converting to base64
+[2026-01-16T12:50:40.503+08:00] screenshotBase64 end
+[2026-01-16T12:50:44.699+08:00] screenshotBase64 begin
+[2026-01-16T12:50:44.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:50:44.699+08:00] adb takeScreenshot 
+[2026-01-16T12:50:45.490+08:00] adb takeScreenshot  end
+[2026-01-16T12:50:45.490+08:00] adb.takeScreenshot completed
+[2026-01-16T12:50:45.490+08:00] Converting to base64
+[2026-01-16T12:50:45.491+08:00] screenshotBase64 end
+[2026-01-16T12:51:32.697+08:00] screenshotBase64 begin
+[2026-01-16T12:51:32.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:51:32.698+08:00] adb takeScreenshot 
+[2026-01-16T12:51:33.455+08:00] adb takeScreenshot  end
+[2026-01-16T12:51:33.455+08:00] adb.takeScreenshot completed
+[2026-01-16T12:51:33.455+08:00] Converting to base64
+[2026-01-16T12:51:33.455+08:00] screenshotBase64 end
+[2026-01-16T12:52:32.698+08:00] screenshotBase64 begin
+[2026-01-16T12:52:32.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:52:32.698+08:00] adb takeScreenshot 
+[2026-01-16T12:52:33.506+08:00] adb takeScreenshot  end
+[2026-01-16T12:52:33.506+08:00] adb.takeScreenshot completed
+[2026-01-16T12:52:33.506+08:00] Converting to base64
+[2026-01-16T12:52:33.507+08:00] screenshotBase64 end
+[2026-01-16T12:53:32.705+08:00] screenshotBase64 begin
+[2026-01-16T12:53:32.705+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:53:32.705+08:00] adb takeScreenshot 
+[2026-01-16T12:53:33.454+08:00] adb takeScreenshot  end
+[2026-01-16T12:53:33.454+08:00] adb.takeScreenshot completed
+[2026-01-16T12:53:33.454+08:00] Converting to base64
+[2026-01-16T12:53:33.455+08:00] screenshotBase64 end
+[2026-01-16T12:54:32.704+08:00] screenshotBase64 begin
+[2026-01-16T12:54:32.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:54:32.704+08:00] adb takeScreenshot 
+[2026-01-16T12:54:33.444+08:00] adb takeScreenshot  end
+[2026-01-16T12:54:33.444+08:00] adb.takeScreenshot completed
+[2026-01-16T12:54:33.444+08:00] Converting to base64
+[2026-01-16T12:54:33.444+08:00] screenshotBase64 end
+[2026-01-16T12:55:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:55:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:55:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:55:33.197+08:00] adb takeScreenshot  end
+[2026-01-16T12:55:33.198+08:00] adb.takeScreenshot completed
+[2026-01-16T12:55:33.198+08:00] Converting to base64
+[2026-01-16T12:55:33.198+08:00] screenshotBase64 end
+[2026-01-16T12:56:32.699+08:00] screenshotBase64 begin
+[2026-01-16T12:56:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:56:32.699+08:00] adb takeScreenshot 
+[2026-01-16T12:56:33.163+08:00] adb takeScreenshot  end
+[2026-01-16T12:56:33.163+08:00] adb.takeScreenshot completed
+[2026-01-16T12:56:33.163+08:00] Converting to base64
+[2026-01-16T12:56:33.164+08:00] screenshotBase64 end
+[2026-01-16T12:57:32.702+08:00] screenshotBase64 begin
+[2026-01-16T12:57:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:57:32.702+08:00] adb takeScreenshot 
+[2026-01-16T12:57:33.212+08:00] adb takeScreenshot  end
+[2026-01-16T12:57:33.212+08:00] adb.takeScreenshot completed
+[2026-01-16T12:57:33.212+08:00] Converting to base64
+[2026-01-16T12:57:33.212+08:00] screenshotBase64 end
+[2026-01-16T12:58:32.705+08:00] screenshotBase64 begin
+[2026-01-16T12:58:32.705+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:58:32.705+08:00] adb takeScreenshot 
+[2026-01-16T12:58:33.221+08:00] adb takeScreenshot  end
+[2026-01-16T12:58:33.221+08:00] adb.takeScreenshot completed
+[2026-01-16T12:58:33.221+08:00] Converting to base64
+[2026-01-16T12:58:33.221+08:00] screenshotBase64 end
+[2026-01-16T12:59:32.708+08:00] screenshotBase64 begin
+[2026-01-16T12:59:32.708+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T12:59:32.708+08:00] adb takeScreenshot 
+[2026-01-16T12:59:33.253+08:00] adb takeScreenshot  end
+[2026-01-16T12:59:33.253+08:00] adb.takeScreenshot completed
+[2026-01-16T12:59:33.253+08:00] Converting to base64
+[2026-01-16T12:59:33.254+08:00] screenshotBase64 end
+[2026-01-16T13:00:32.704+08:00] screenshotBase64 begin
+[2026-01-16T13:00:32.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:00:32.704+08:00] adb takeScreenshot 
+[2026-01-16T13:00:33.544+08:00] adb takeScreenshot  end
+[2026-01-16T13:00:33.544+08:00] adb.takeScreenshot completed
+[2026-01-16T13:00:33.544+08:00] Converting to base64
+[2026-01-16T13:00:33.545+08:00] screenshotBase64 end
+[2026-01-16T13:01:32.703+08:00] screenshotBase64 begin
+[2026-01-16T13:01:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:01:32.703+08:00] adb takeScreenshot 
+[2026-01-16T13:01:33.546+08:00] adb takeScreenshot  end
+[2026-01-16T13:01:33.546+08:00] adb.takeScreenshot completed
+[2026-01-16T13:01:33.546+08:00] Converting to base64
+[2026-01-16T13:01:33.546+08:00] screenshotBase64 end
+[2026-01-16T13:02:32.703+08:00] screenshotBase64 begin
+[2026-01-16T13:02:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:02:32.703+08:00] adb takeScreenshot 
+[2026-01-16T13:02:33.497+08:00] adb takeScreenshot  end
+[2026-01-16T13:02:33.497+08:00] adb.takeScreenshot completed
+[2026-01-16T13:02:33.497+08:00] Converting to base64
+[2026-01-16T13:02:33.498+08:00] screenshotBase64 end
+[2026-01-16T13:03:32.701+08:00] screenshotBase64 begin
+[2026-01-16T13:03:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:03:32.701+08:00] adb takeScreenshot 
+[2026-01-16T13:03:33.188+08:00] adb takeScreenshot  end
+[2026-01-16T13:03:33.188+08:00] adb.takeScreenshot completed
+[2026-01-16T13:03:33.188+08:00] Converting to base64
+[2026-01-16T13:03:33.188+08:00] screenshotBase64 end
+[2026-01-16T13:04:32.703+08:00] screenshotBase64 begin
+[2026-01-16T13:04:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:04:32.703+08:00] adb takeScreenshot 
+[2026-01-16T13:04:33.309+08:00] adb takeScreenshot  end
+[2026-01-16T13:04:33.309+08:00] adb.takeScreenshot completed
+[2026-01-16T13:04:33.309+08:00] Converting to base64
+[2026-01-16T13:04:33.309+08:00] screenshotBase64 end
+[2026-01-16T13:05:32.705+08:00] screenshotBase64 begin
+[2026-01-16T13:05:32.705+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:05:32.705+08:00] adb takeScreenshot 
+[2026-01-16T13:05:33.259+08:00] adb takeScreenshot  end
+[2026-01-16T13:05:33.259+08:00] adb.takeScreenshot completed
+[2026-01-16T13:05:33.259+08:00] Converting to base64
+[2026-01-16T13:05:33.259+08:00] screenshotBase64 end
+[2026-01-16T13:06:32.703+08:00] screenshotBase64 begin
+[2026-01-16T13:06:32.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:06:32.703+08:00] adb takeScreenshot 
+[2026-01-16T13:06:33.558+08:00] adb takeScreenshot  end
+[2026-01-16T13:06:33.558+08:00] adb.takeScreenshot completed
+[2026-01-16T13:06:33.558+08:00] Converting to base64
+[2026-01-16T13:06:33.559+08:00] screenshotBase64 end
+[2026-01-16T13:07:07.824+08:00] screenshotBase64 begin
+[2026-01-16T13:07:07.825+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:07.825+08:00] adb takeScreenshot 
+[2026-01-16T13:07:08.514+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:08.514+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:08.514+08:00] Converting to base64
+[2026-01-16T13:07:08.515+08:00] screenshotBase64 end
+[2026-01-16T13:07:09.210+08:00] screenshotBase64 begin
+[2026-01-16T13:07:09.210+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:09.210+08:00] adb takeScreenshot 
+[2026-01-16T13:07:09.969+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:09.969+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:09.969+08:00] Converting to base64
+[2026-01-16T13:07:09.970+08:00] screenshotBase64 end
+[2026-01-16T13:07:14.207+08:00] screenshotBase64 begin
+[2026-01-16T13:07:14.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:14.208+08:00] adb takeScreenshot 
+[2026-01-16T13:07:14.953+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:14.953+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:14.953+08:00] Converting to base64
+[2026-01-16T13:07:14.954+08:00] screenshotBase64 end
+[2026-01-16T13:07:19.207+08:00] screenshotBase64 begin
+[2026-01-16T13:07:19.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:19.207+08:00] adb takeScreenshot 
+[2026-01-16T13:07:20.037+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:20.037+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:20.037+08:00] Converting to base64
+[2026-01-16T13:07:20.038+08:00] screenshotBase64 end
+[2026-01-16T13:07:24.208+08:00] screenshotBase64 begin
+[2026-01-16T13:07:24.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:24.208+08:00] adb takeScreenshot 
+[2026-01-16T13:07:24.898+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:24.898+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:24.898+08:00] Converting to base64
+[2026-01-16T13:07:24.898+08:00] screenshotBase64 end
+[2026-01-16T13:07:29.207+08:00] screenshotBase64 begin
+[2026-01-16T13:07:29.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:29.207+08:00] adb takeScreenshot 
+[2026-01-16T13:07:29.953+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:29.953+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:29.953+08:00] Converting to base64
+[2026-01-16T13:07:29.953+08:00] screenshotBase64 end
+[2026-01-16T13:07:34.208+08:00] screenshotBase64 begin
+[2026-01-16T13:07:34.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:34.208+08:00] adb takeScreenshot 
+[2026-01-16T13:07:35.025+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:35.025+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:35.025+08:00] Converting to base64
+[2026-01-16T13:07:35.026+08:00] screenshotBase64 end
+[2026-01-16T13:07:39.209+08:00] screenshotBase64 begin
+[2026-01-16T13:07:39.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:39.209+08:00] adb takeScreenshot 
+[2026-01-16T13:07:39.991+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:39.991+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:39.991+08:00] Converting to base64
+[2026-01-16T13:07:39.992+08:00] screenshotBase64 end
+[2026-01-16T13:07:44.207+08:00] screenshotBase64 begin
+[2026-01-16T13:07:44.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:44.208+08:00] adb takeScreenshot 
+[2026-01-16T13:07:45.030+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:45.030+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:45.030+08:00] Converting to base64
+[2026-01-16T13:07:45.031+08:00] screenshotBase64 end
+[2026-01-16T13:07:49.206+08:00] screenshotBase64 begin
+[2026-01-16T13:07:49.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:49.206+08:00] adb takeScreenshot 
+[2026-01-16T13:07:50.010+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:50.010+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:50.010+08:00] Converting to base64
+[2026-01-16T13:07:50.011+08:00] screenshotBase64 end
+[2026-01-16T13:07:54.234+08:00] screenshotBase64 begin
+[2026-01-16T13:07:54.234+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:07:54.234+08:00] adb takeScreenshot 
+[2026-01-16T13:07:54.961+08:00] adb takeScreenshot  end
+[2026-01-16T13:07:54.961+08:00] adb.takeScreenshot completed
+[2026-01-16T13:07:54.961+08:00] Converting to base64
+[2026-01-16T13:07:54.962+08:00] screenshotBase64 end
+[2026-01-16T13:08:00.935+08:00] screenshotBase64 begin
+[2026-01-16T13:08:00.935+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:00.935+08:00] adb takeScreenshot 
+[2026-01-16T13:08:01.698+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:01.698+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:01.698+08:00] Converting to base64
+[2026-01-16T13:08:01.700+08:00] screenshotBase64 end
+[2026-01-16T13:08:04.207+08:00] screenshotBase64 begin
+[2026-01-16T13:08:04.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:04.207+08:00] adb takeScreenshot 
+[2026-01-16T13:08:05.061+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:05.061+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:05.061+08:00] Converting to base64
+[2026-01-16T13:08:05.061+08:00] screenshotBase64 end
+[2026-01-16T13:08:09.207+08:00] screenshotBase64 begin
+[2026-01-16T13:08:09.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:09.208+08:00] adb takeScreenshot 
+[2026-01-16T13:08:09.919+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:09.919+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:09.919+08:00] Converting to base64
+[2026-01-16T13:08:09.920+08:00] screenshotBase64 end
+[2026-01-16T13:08:14.209+08:00] screenshotBase64 begin
+[2026-01-16T13:08:14.210+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:14.210+08:00] adb takeScreenshot 
+[2026-01-16T13:08:14.954+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:14.954+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:14.954+08:00] Converting to base64
+[2026-01-16T13:08:14.955+08:00] screenshotBase64 end
+[2026-01-16T13:08:19.207+08:00] screenshotBase64 begin
+[2026-01-16T13:08:19.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:19.208+08:00] adb takeScreenshot 
+[2026-01-16T13:08:20.000+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:20.000+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:20.000+08:00] Converting to base64
+[2026-01-16T13:08:20.001+08:00] screenshotBase64 end
+[2026-01-16T13:08:24.207+08:00] screenshotBase64 begin
+[2026-01-16T13:08:24.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:24.207+08:00] adb takeScreenshot 
+[2026-01-16T13:08:24.891+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:24.891+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:24.891+08:00] Converting to base64
+[2026-01-16T13:08:24.891+08:00] screenshotBase64 end
+[2026-01-16T13:08:26.353+08:00] Initializing ADB with device ID: 192.168.1.153:5555
+[2026-01-16T13:08:26.357+08:00] adb shell wm,size
+[2026-01-16T13:08:26.556+08:00] adb shell wm,size end
+[2026-01-16T13:08:26.556+08:00] Using Physical size: 1440x2560
+[2026-01-16T13:08:26.556+08:00] adb shell dumpsys input | grep SurfaceOrientation
+[2026-01-16T13:08:26.786+08:00] adb shell dumpsys input | grep SurfaceOrientation end
+[2026-01-16T13:08:26.786+08:00] Screen orientation: 0
+[2026-01-16T13:08:26.786+08:00] ADB initialized successfully 
+DeviceId: 192.168.1.153:5555
+ScreenSize:
+  physical size: 1440x2560
+
+[2026-01-16T13:08:28.638+08:00] screenshotBase64 begin
+[2026-01-16T13:08:28.638+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:28.638+08:00] adb takeScreenshot 
+[2026-01-16T13:08:29.208+08:00] screenshotBase64 begin
+[2026-01-16T13:08:29.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:29.208+08:00] adb takeScreenshot 
+[2026-01-16T13:08:29.393+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:29.393+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:29.393+08:00] Converting to base64
+[2026-01-16T13:08:29.394+08:00] screenshotBase64 end
+[2026-01-16T13:08:29.394+08:00] adb getScreenDensity 
+[2026-01-16T13:08:29.593+08:00] adb getScreenDensity  end
+[2026-01-16T13:08:29.593+08:00] Initialized device pixel ratio: 4
+[2026-01-16T13:08:30.164+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:30.164+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:30.164+08:00] Converting to base64
+[2026-01-16T13:08:30.165+08:00] screenshotBase64 end
+[2026-01-16T13:08:34.208+08:00] screenshotBase64 begin
+[2026-01-16T13:08:34.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:34.208+08:00] adb takeScreenshot 
+[2026-01-16T13:08:35.026+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:35.026+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:35.026+08:00] Converting to base64
+[2026-01-16T13:08:35.026+08:00] screenshotBase64 end
+[2026-01-16T13:08:39.208+08:00] screenshotBase64 begin
+[2026-01-16T13:08:39.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:39.208+08:00] adb takeScreenshot 
+[2026-01-16T13:08:39.919+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:39.920+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:39.920+08:00] Converting to base64
+[2026-01-16T13:08:39.920+08:00] screenshotBase64 end
+[2026-01-16T13:08:40.958+08:00] screenshotBase64 begin
+[2026-01-16T13:08:40.958+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:40.958+08:00] adb takeScreenshot 
+[2026-01-16T13:08:41.626+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:41.626+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:41.626+08:00] Converting to base64
+[2026-01-16T13:08:41.627+08:00] screenshotBase64 end
+[2026-01-16T13:08:41.943+08:00] adb shell input swipe 716 900 1440 900 1000
+[2026-01-16T13:08:43.144+08:00] adb shell input swipe 716 900 1440 900 1000 end
+[2026-01-16T13:08:43.945+08:00] screenshotBase64 begin
+[2026-01-16T13:08:43.945+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:43.945+08:00] adb takeScreenshot 
+[2026-01-16T13:08:44.209+08:00] screenshotBase64 begin
+[2026-01-16T13:08:44.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:44.209+08:00] adb takeScreenshot 
+[2026-01-16T13:08:44.731+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:44.731+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:44.731+08:00] Converting to base64
+[2026-01-16T13:08:44.732+08:00] screenshotBase64 end
+[2026-01-16T13:08:46.724+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:46.724+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:46.724+08:00] Converting to base64
+[2026-01-16T13:08:46.724+08:00] screenshotBase64 end
+[2026-01-16T13:08:49.211+08:00] screenshotBase64 begin
+[2026-01-16T13:08:49.212+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:49.212+08:00] adb takeScreenshot 
+[2026-01-16T13:08:50.026+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:50.026+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:50.026+08:00] Converting to base64
+[2026-01-16T13:08:50.027+08:00] screenshotBase64 end
+[2026-01-16T13:08:54.206+08:00] screenshotBase64 begin
+[2026-01-16T13:08:54.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:54.207+08:00] adb takeScreenshot 
+[2026-01-16T13:08:54.903+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:54.903+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:54.903+08:00] Converting to base64
+[2026-01-16T13:08:54.904+08:00] screenshotBase64 end
+[2026-01-16T13:08:59.207+08:00] screenshotBase64 begin
+[2026-01-16T13:08:59.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:08:59.207+08:00] adb takeScreenshot 
+[2026-01-16T13:08:59.951+08:00] adb takeScreenshot  end
+[2026-01-16T13:08:59.951+08:00] adb.takeScreenshot completed
+[2026-01-16T13:08:59.951+08:00] Converting to base64
+[2026-01-16T13:08:59.952+08:00] screenshotBase64 end
+[2026-01-16T13:09:04.207+08:00] screenshotBase64 begin
+[2026-01-16T13:09:04.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:04.208+08:00] adb takeScreenshot 
+[2026-01-16T13:09:05.023+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:05.023+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:05.023+08:00] Converting to base64
+[2026-01-16T13:09:05.024+08:00] screenshotBase64 end
+[2026-01-16T13:09:09.208+08:00] screenshotBase64 begin
+[2026-01-16T13:09:09.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:09.209+08:00] adb takeScreenshot 
+[2026-01-16T13:09:09.964+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:09.964+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:09.964+08:00] Converting to base64
+[2026-01-16T13:09:09.965+08:00] screenshotBase64 end
+[2026-01-16T13:09:14.206+08:00] screenshotBase64 begin
+[2026-01-16T13:09:14.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:14.207+08:00] adb takeScreenshot 
+[2026-01-16T13:09:15.007+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:15.007+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:15.007+08:00] Converting to base64
+[2026-01-16T13:09:15.008+08:00] screenshotBase64 end
+[2026-01-16T13:09:19.207+08:00] screenshotBase64 begin
+[2026-01-16T13:09:19.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:19.207+08:00] adb takeScreenshot 
+[2026-01-16T13:09:20.036+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:20.036+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:20.036+08:00] Converting to base64
+[2026-01-16T13:09:20.037+08:00] screenshotBase64 end
+[2026-01-16T13:09:21.108+08:00] Initializing ADB with device ID: 192.168.1.153:5555
+[2026-01-16T13:09:21.111+08:00] adb shell wm,size
+[2026-01-16T13:09:21.321+08:00] adb shell wm,size end
+[2026-01-16T13:09:21.321+08:00] Using Physical size: 1440x2560
+[2026-01-16T13:09:21.321+08:00] adb shell dumpsys input | grep SurfaceOrientation
+[2026-01-16T13:09:21.534+08:00] adb shell dumpsys input | grep SurfaceOrientation end
+[2026-01-16T13:09:21.535+08:00] Screen orientation: 0
+[2026-01-16T13:09:21.535+08:00] ADB initialized successfully 
+DeviceId: 192.168.1.153:5555
+ScreenSize:
+  physical size: 1440x2560
+
+[2026-01-16T13:09:23.432+08:00] screenshotBase64 begin
+[2026-01-16T13:09:23.432+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:23.432+08:00] adb takeScreenshot 
+[2026-01-16T13:09:24.194+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:24.194+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:24.194+08:00] Converting to base64
+[2026-01-16T13:09:24.194+08:00] screenshotBase64 end
+[2026-01-16T13:09:24.195+08:00] adb getScreenDensity 
+[2026-01-16T13:09:24.208+08:00] screenshotBase64 begin
+[2026-01-16T13:09:24.209+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:24.209+08:00] adb takeScreenshot 
+[2026-01-16T13:09:24.401+08:00] adb getScreenDensity  end
+[2026-01-16T13:09:24.401+08:00] Initialized device pixel ratio: 4
+[2026-01-16T13:09:25.034+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:25.034+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:25.034+08:00] Converting to base64
+[2026-01-16T13:09:25.035+08:00] screenshotBase64 end
+[2026-01-16T13:09:29.206+08:00] screenshotBase64 begin
+[2026-01-16T13:09:29.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:29.207+08:00] adb takeScreenshot 
+[2026-01-16T13:09:29.977+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:29.977+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:29.977+08:00] Converting to base64
+[2026-01-16T13:09:29.978+08:00] screenshotBase64 end
+[2026-01-16T13:09:34.207+08:00] screenshotBase64 begin
+[2026-01-16T13:09:34.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:34.207+08:00] adb takeScreenshot 
+[2026-01-16T13:09:35.044+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:35.044+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:35.044+08:00] Converting to base64
+[2026-01-16T13:09:35.045+08:00] screenshotBase64 end
+[2026-01-16T13:09:39.206+08:00] screenshotBase64 begin
+[2026-01-16T13:09:39.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:39.206+08:00] adb takeScreenshot 
+[2026-01-16T13:09:39.938+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:39.938+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:39.938+08:00] Converting to base64
+[2026-01-16T13:09:39.939+08:00] screenshotBase64 end
+[2026-01-16T13:09:44.207+08:00] screenshotBase64 begin
+[2026-01-16T13:09:44.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:44.207+08:00] adb takeScreenshot 
+[2026-01-16T13:09:44.970+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:44.970+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:44.970+08:00] Converting to base64
+[2026-01-16T13:09:44.971+08:00] screenshotBase64 end
+[2026-01-16T13:09:49.206+08:00] screenshotBase64 begin
+[2026-01-16T13:09:49.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:49.206+08:00] adb takeScreenshot 
+[2026-01-16T13:09:50.013+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:50.013+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:50.013+08:00] Converting to base64
+[2026-01-16T13:09:50.013+08:00] screenshotBase64 end
+[2026-01-16T13:09:54.207+08:00] screenshotBase64 begin
+[2026-01-16T13:09:54.208+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:54.208+08:00] adb takeScreenshot 
+[2026-01-16T13:09:54.948+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:54.949+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:54.949+08:00] Converting to base64
+[2026-01-16T13:09:54.949+08:00] screenshotBase64 end
+[2026-01-16T13:09:56.174+08:00] screenshotBase64 begin
+[2026-01-16T13:09:56.174+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:56.174+08:00] adb takeScreenshot 
+[2026-01-16T13:09:56.854+08:00] adb takeScreenshot  end
+[2026-01-16T13:09:56.854+08:00] adb.takeScreenshot completed
+[2026-01-16T13:09:56.854+08:00] Converting to base64
+[2026-01-16T13:09:56.854+08:00] screenshotBase64 end
+[2026-01-16T13:09:57.163+08:00] adb shell input swipe 720 892 0 892 1000
+[2026-01-16T13:09:58.377+08:00] adb shell input swipe 720 892 0 892 1000 end
+[2026-01-16T13:09:59.180+08:00] screenshotBase64 begin
+[2026-01-16T13:09:59.180+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:59.180+08:00] adb takeScreenshot 
+[2026-01-16T13:09:59.206+08:00] screenshotBase64 begin
+[2026-01-16T13:09:59.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:09:59.207+08:00] adb takeScreenshot 
+[2026-01-16T13:10:00.008+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:00.008+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:00.008+08:00] Converting to base64
+[2026-01-16T13:10:00.008+08:00] screenshotBase64 end
+[2026-01-16T13:10:00.023+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:00.023+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:00.023+08:00] Converting to base64
+[2026-01-16T13:10:00.024+08:00] screenshotBase64 end
+[2026-01-16T13:10:04.207+08:00] screenshotBase64 begin
+[2026-01-16T13:10:04.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:04.208+08:00] adb takeScreenshot 
+[2026-01-16T13:10:05.031+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:05.032+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:05.032+08:00] Converting to base64
+[2026-01-16T13:10:05.032+08:00] screenshotBase64 end
+[2026-01-16T13:10:09.207+08:00] screenshotBase64 begin
+[2026-01-16T13:10:09.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:09.207+08:00] adb takeScreenshot 
+[2026-01-16T13:10:09.906+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:09.906+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:09.906+08:00] Converting to base64
+[2026-01-16T13:10:09.907+08:00] screenshotBase64 end
+[2026-01-16T13:10:14.206+08:00] screenshotBase64 begin
+[2026-01-16T13:10:14.207+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:14.207+08:00] adb takeScreenshot 
+[2026-01-16T13:10:15.003+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:15.003+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:15.003+08:00] Converting to base64
+[2026-01-16T13:10:15.004+08:00] screenshotBase64 end
+[2026-01-16T13:10:19.213+08:00] screenshotBase64 begin
+[2026-01-16T13:10:19.213+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:19.213+08:00] adb takeScreenshot 
+[2026-01-16T13:10:20.018+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:20.018+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:20.018+08:00] Converting to base64
+[2026-01-16T13:10:20.019+08:00] screenshotBase64 end
+[2026-01-16T13:10:24.206+08:00] screenshotBase64 begin
+[2026-01-16T13:10:24.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:24.206+08:00] adb takeScreenshot 
+[2026-01-16T13:10:24.905+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:24.906+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:24.906+08:00] Converting to base64
+[2026-01-16T13:10:24.906+08:00] screenshotBase64 end
+[2026-01-16T13:10:29.206+08:00] screenshotBase64 begin
+[2026-01-16T13:10:29.206+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:29.206+08:00] adb takeScreenshot 
+[2026-01-16T13:10:29.943+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:29.943+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:29.943+08:00] Converting to base64
+[2026-01-16T13:10:29.944+08:00] screenshotBase64 end
+[2026-01-16T13:10:34.698+08:00] screenshotBase64 begin
+[2026-01-16T13:10:34.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:34.698+08:00] adb takeScreenshot 
+[2026-01-16T13:10:35.577+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:35.577+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:35.577+08:00] Converting to base64
+[2026-01-16T13:10:35.578+08:00] screenshotBase64 end
+[2026-01-16T13:10:39.703+08:00] screenshotBase64 begin
+[2026-01-16T13:10:39.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:39.703+08:00] adb takeScreenshot 
+[2026-01-16T13:10:40.454+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:40.454+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:40.454+08:00] Converting to base64
+[2026-01-16T13:10:40.455+08:00] screenshotBase64 end
+[2026-01-16T13:10:44.698+08:00] screenshotBase64 begin
+[2026-01-16T13:10:44.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:44.698+08:00] adb takeScreenshot 
+[2026-01-16T13:10:45.493+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:45.493+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:45.493+08:00] Converting to base64
+[2026-01-16T13:10:45.494+08:00] screenshotBase64 end
+[2026-01-16T13:10:49.700+08:00] screenshotBase64 begin
+[2026-01-16T13:10:49.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:49.700+08:00] adb takeScreenshot 
+[2026-01-16T13:10:50.509+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:50.509+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:50.510+08:00] Converting to base64
+[2026-01-16T13:10:50.511+08:00] screenshotBase64 end
+[2026-01-16T13:10:54.698+08:00] screenshotBase64 begin
+[2026-01-16T13:10:54.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:54.698+08:00] adb takeScreenshot 
+[2026-01-16T13:10:55.352+08:00] adb takeScreenshot  end
+[2026-01-16T13:10:55.352+08:00] adb.takeScreenshot completed
+[2026-01-16T13:10:55.352+08:00] Converting to base64
+[2026-01-16T13:10:55.353+08:00] screenshotBase64 end
+[2026-01-16T13:10:59.703+08:00] screenshotBase64 begin
+[2026-01-16T13:10:59.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:10:59.703+08:00] adb takeScreenshot 
+[2026-01-16T13:11:00.453+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:00.453+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:00.453+08:00] Converting to base64
+[2026-01-16T13:11:00.453+08:00] screenshotBase64 end
+[2026-01-16T13:11:04.698+08:00] screenshotBase64 begin
+[2026-01-16T13:11:04.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:04.698+08:00] adb takeScreenshot 
+[2026-01-16T13:11:05.506+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:05.506+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:05.506+08:00] Converting to base64
+[2026-01-16T13:11:05.507+08:00] screenshotBase64 end
+[2026-01-16T13:11:09.700+08:00] screenshotBase64 begin
+[2026-01-16T13:11:09.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:09.700+08:00] adb takeScreenshot 
+[2026-01-16T13:11:10.426+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:10.426+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:10.426+08:00] Converting to base64
+[2026-01-16T13:11:10.427+08:00] screenshotBase64 end
+[2026-01-16T13:11:14.697+08:00] screenshotBase64 begin
+[2026-01-16T13:11:14.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:14.697+08:00] adb takeScreenshot 
+[2026-01-16T13:11:15.424+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:15.424+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:15.424+08:00] Converting to base64
+[2026-01-16T13:11:15.424+08:00] screenshotBase64 end
+[2026-01-16T13:11:19.705+08:00] screenshotBase64 begin
+[2026-01-16T13:11:19.705+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:19.705+08:00] adb takeScreenshot 
+[2026-01-16T13:11:20.527+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:20.527+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:20.527+08:00] Converting to base64
+[2026-01-16T13:11:20.528+08:00] screenshotBase64 end
+[2026-01-16T13:11:24.696+08:00] screenshotBase64 begin
+[2026-01-16T13:11:24.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:24.697+08:00] adb takeScreenshot 
+[2026-01-16T13:11:25.384+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:25.384+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:25.384+08:00] Converting to base64
+[2026-01-16T13:11:25.385+08:00] screenshotBase64 end
+[2026-01-16T13:11:29.701+08:00] screenshotBase64 begin
+[2026-01-16T13:11:29.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:29.701+08:00] adb takeScreenshot 
+[2026-01-16T13:11:30.418+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:30.418+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:30.418+08:00] Converting to base64
+[2026-01-16T13:11:30.419+08:00] screenshotBase64 end
+[2026-01-16T13:11:34.227+08:00] screenshotBase64 begin
+[2026-01-16T13:11:34.227+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:34.227+08:00] adb takeScreenshot 
+[2026-01-16T13:11:35.095+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:35.095+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:35.095+08:00] Converting to base64
+[2026-01-16T13:11:35.096+08:00] screenshotBase64 end
+[2026-01-16T13:11:40.333+08:00] screenshotBase64 begin
+[2026-01-16T13:11:40.333+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:40.333+08:00] adb takeScreenshot 
+[2026-01-16T13:11:41.049+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:41.049+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:41.049+08:00] Converting to base64
+[2026-01-16T13:11:41.050+08:00] screenshotBase64 end
+[2026-01-16T13:11:44.742+08:00] screenshotBase64 begin
+[2026-01-16T13:11:44.742+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:44.742+08:00] adb takeScreenshot 
+[2026-01-16T13:11:45.496+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:45.496+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:45.496+08:00] Converting to base64
+[2026-01-16T13:11:45.497+08:00] screenshotBase64 end
+[2026-01-16T13:11:49.701+08:00] screenshotBase64 begin
+[2026-01-16T13:11:49.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:49.701+08:00] adb takeScreenshot 
+[2026-01-16T13:11:50.508+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:50.508+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:50.508+08:00] Converting to base64
+[2026-01-16T13:11:50.508+08:00] screenshotBase64 end
+[2026-01-16T13:11:54.696+08:00] screenshotBase64 begin
+[2026-01-16T13:11:54.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:54.697+08:00] adb takeScreenshot 
+[2026-01-16T13:11:55.383+08:00] adb takeScreenshot  end
+[2026-01-16T13:11:55.383+08:00] adb.takeScreenshot completed
+[2026-01-16T13:11:55.383+08:00] Converting to base64
+[2026-01-16T13:11:55.383+08:00] screenshotBase64 end
+[2026-01-16T13:11:59.702+08:00] screenshotBase64 begin
+[2026-01-16T13:11:59.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:11:59.702+08:00] adb takeScreenshot 
+[2026-01-16T13:12:00.441+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:00.441+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:00.441+08:00] Converting to base64
+[2026-01-16T13:12:00.441+08:00] screenshotBase64 end
+[2026-01-16T13:12:04.701+08:00] screenshotBase64 begin
+[2026-01-16T13:12:04.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:04.702+08:00] adb takeScreenshot 
+[2026-01-16T13:12:05.525+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:05.525+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:05.525+08:00] Converting to base64
+[2026-01-16T13:12:05.526+08:00] screenshotBase64 end
+[2026-01-16T13:12:09.705+08:00] screenshotBase64 begin
+[2026-01-16T13:12:09.705+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:09.705+08:00] adb takeScreenshot 
+[2026-01-16T13:12:10.417+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:10.418+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:10.418+08:00] Converting to base64
+[2026-01-16T13:12:10.418+08:00] screenshotBase64 end
+[2026-01-16T13:12:14.697+08:00] screenshotBase64 begin
+[2026-01-16T13:12:14.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:14.697+08:00] adb takeScreenshot 
+[2026-01-16T13:12:15.414+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:15.415+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:15.415+08:00] Converting to base64
+[2026-01-16T13:12:15.415+08:00] screenshotBase64 end
+[2026-01-16T13:12:19.700+08:00] screenshotBase64 begin
+[2026-01-16T13:12:19.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:19.700+08:00] adb takeScreenshot 
+[2026-01-16T13:12:20.469+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:20.469+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:20.469+08:00] Converting to base64
+[2026-01-16T13:12:20.469+08:00] screenshotBase64 end
+[2026-01-16T13:12:25.415+08:00] screenshotBase64 begin
+[2026-01-16T13:12:25.416+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:25.416+08:00] adb takeScreenshot 
+[2026-01-16T13:12:26.110+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:26.110+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:26.110+08:00] Converting to base64
+[2026-01-16T13:12:26.110+08:00] screenshotBase64 end
+[2026-01-16T13:12:29.703+08:00] screenshotBase64 begin
+[2026-01-16T13:12:29.703+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:29.703+08:00] adb takeScreenshot 
+[2026-01-16T13:12:30.424+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:30.424+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:30.424+08:00] Converting to base64
+[2026-01-16T13:12:30.425+08:00] screenshotBase64 end
+[2026-01-16T13:12:34.706+08:00] screenshotBase64 begin
+[2026-01-16T13:12:34.706+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:34.706+08:00] adb takeScreenshot 
+[2026-01-16T13:12:35.530+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:35.530+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:35.530+08:00] Converting to base64
+[2026-01-16T13:12:35.531+08:00] screenshotBase64 end
+[2026-01-16T13:12:39.702+08:00] screenshotBase64 begin
+[2026-01-16T13:12:39.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:12:39.703+08:00] adb takeScreenshot 
+[2026-01-16T13:12:40.428+08:00] adb takeScreenshot  end
+[2026-01-16T13:12:40.428+08:00] adb.takeScreenshot completed
+[2026-01-16T13:12:40.428+08:00] Converting to base64
+[2026-01-16T13:12:40.429+08:00] screenshotBase64 end
+[2026-01-16T13:13:32.701+08:00] screenshotBase64 begin
+[2026-01-16T13:13:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:13:32.701+08:00] adb takeScreenshot 
+[2026-01-16T13:13:33.164+08:00] adb takeScreenshot  end
+[2026-01-16T13:13:33.164+08:00] adb.takeScreenshot completed
+[2026-01-16T13:13:33.164+08:00] Converting to base64
+[2026-01-16T13:13:33.165+08:00] screenshotBase64 end
+[2026-01-16T13:14:32.698+08:00] screenshotBase64 begin
+[2026-01-16T13:14:32.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:14:32.698+08:00] adb takeScreenshot 
+[2026-01-16T13:14:33.169+08:00] adb takeScreenshot  end
+[2026-01-16T13:14:33.169+08:00] adb.takeScreenshot completed
+[2026-01-16T13:14:33.169+08:00] Converting to base64
+[2026-01-16T13:14:33.169+08:00] screenshotBase64 end
+[2026-01-16T13:15:32.697+08:00] screenshotBase64 begin
+[2026-01-16T13:15:32.697+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:15:32.697+08:00] adb takeScreenshot 
+[2026-01-16T13:15:33.147+08:00] adb takeScreenshot  end
+[2026-01-16T13:15:33.147+08:00] adb.takeScreenshot completed
+[2026-01-16T13:15:33.147+08:00] Converting to base64
+[2026-01-16T13:15:33.147+08:00] screenshotBase64 end
+[2026-01-16T13:16:32.699+08:00] screenshotBase64 begin
+[2026-01-16T13:16:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:16:32.699+08:00] adb takeScreenshot 
+[2026-01-16T13:16:33.180+08:00] adb takeScreenshot  end
+[2026-01-16T13:16:33.180+08:00] adb.takeScreenshot completed
+[2026-01-16T13:16:33.180+08:00] Converting to base64
+[2026-01-16T13:16:33.180+08:00] screenshotBase64 end
+[2026-01-16T13:17:32.701+08:00] screenshotBase64 begin
+[2026-01-16T13:17:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:17:32.701+08:00] adb takeScreenshot 
+[2026-01-16T13:17:33.397+08:00] adb takeScreenshot  end
+[2026-01-16T13:17:33.397+08:00] adb.takeScreenshot completed
+[2026-01-16T13:17:33.397+08:00] Converting to base64
+[2026-01-16T13:17:33.398+08:00] screenshotBase64 end
+[2026-01-16T13:18:32.704+08:00] screenshotBase64 begin
+[2026-01-16T13:18:32.704+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:18:32.704+08:00] adb takeScreenshot 
+[2026-01-16T13:18:33.368+08:00] adb takeScreenshot  end
+[2026-01-16T13:18:33.368+08:00] adb.takeScreenshot completed
+[2026-01-16T13:18:33.368+08:00] Converting to base64
+[2026-01-16T13:18:33.369+08:00] screenshotBase64 end
+[2026-01-16T13:19:32.699+08:00] screenshotBase64 begin
+[2026-01-16T13:19:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:19:32.699+08:00] adb takeScreenshot 
+[2026-01-16T13:19:33.456+08:00] adb takeScreenshot  end
+[2026-01-16T13:19:33.456+08:00] adb.takeScreenshot completed
+[2026-01-16T13:19:33.456+08:00] Converting to base64
+[2026-01-16T13:19:33.457+08:00] screenshotBase64 end
+[2026-01-16T13:20:32.700+08:00] screenshotBase64 begin
+[2026-01-16T13:20:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:20:32.700+08:00] adb takeScreenshot 
+[2026-01-16T13:20:33.350+08:00] adb takeScreenshot  end
+[2026-01-16T13:20:33.350+08:00] adb.takeScreenshot completed
+[2026-01-16T13:20:33.350+08:00] Converting to base64
+[2026-01-16T13:20:33.351+08:00] screenshotBase64 end
+[2026-01-16T13:21:32.698+08:00] screenshotBase64 begin
+[2026-01-16T13:21:32.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:21:32.698+08:00] adb takeScreenshot 
+[2026-01-16T13:21:33.371+08:00] adb takeScreenshot  end
+[2026-01-16T13:21:33.371+08:00] adb.takeScreenshot completed
+[2026-01-16T13:21:33.371+08:00] Converting to base64
+[2026-01-16T13:21:33.372+08:00] screenshotBase64 end
+[2026-01-16T13:22:32.699+08:00] screenshotBase64 begin
+[2026-01-16T13:22:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:22:32.699+08:00] adb takeScreenshot 
+[2026-01-16T13:22:33.336+08:00] adb takeScreenshot  end
+[2026-01-16T13:22:33.336+08:00] adb.takeScreenshot completed
+[2026-01-16T13:22:33.336+08:00] Converting to base64
+[2026-01-16T13:22:33.336+08:00] screenshotBase64 end
+[2026-01-16T13:23:32.701+08:00] screenshotBase64 begin
+[2026-01-16T13:23:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:23:32.701+08:00] adb takeScreenshot 
+[2026-01-16T13:23:33.197+08:00] adb takeScreenshot  end
+[2026-01-16T13:23:33.197+08:00] adb.takeScreenshot completed
+[2026-01-16T13:23:33.197+08:00] Converting to base64
+[2026-01-16T13:23:33.197+08:00] screenshotBase64 end
+[2026-01-16T13:24:32.700+08:00] screenshotBase64 begin
+[2026-01-16T13:24:32.700+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:24:32.700+08:00] adb takeScreenshot 
+[2026-01-16T13:24:33.234+08:00] adb takeScreenshot  end
+[2026-01-16T13:24:33.235+08:00] adb.takeScreenshot completed
+[2026-01-16T13:24:33.235+08:00] Converting to base64
+[2026-01-16T13:24:33.235+08:00] screenshotBase64 end
+[2026-01-16T13:25:32.699+08:00] screenshotBase64 begin
+[2026-01-16T13:25:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:25:32.699+08:00] adb takeScreenshot 
+[2026-01-16T13:25:33.370+08:00] adb takeScreenshot  end
+[2026-01-16T13:25:33.370+08:00] adb.takeScreenshot completed
+[2026-01-16T13:25:33.370+08:00] Converting to base64
+[2026-01-16T13:25:33.371+08:00] screenshotBase64 end
+[2026-01-16T13:26:32.701+08:00] screenshotBase64 begin
+[2026-01-16T13:26:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:26:32.702+08:00] adb takeScreenshot 
+[2026-01-16T13:26:33.336+08:00] adb takeScreenshot  end
+[2026-01-16T13:26:33.336+08:00] adb.takeScreenshot completed
+[2026-01-16T13:26:33.336+08:00] Converting to base64
+[2026-01-16T13:26:33.337+08:00] screenshotBase64 end
+[2026-01-16T13:27:32.699+08:00] screenshotBase64 begin
+[2026-01-16T13:27:32.699+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:27:32.699+08:00] adb takeScreenshot 
+[2026-01-16T13:27:33.312+08:00] adb takeScreenshot  end
+[2026-01-16T13:27:33.312+08:00] adb.takeScreenshot completed
+[2026-01-16T13:27:33.312+08:00] Converting to base64
+[2026-01-16T13:27:33.312+08:00] screenshotBase64 end
+[2026-01-16T13:28:32.698+08:00] screenshotBase64 begin
+[2026-01-16T13:28:32.698+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:28:32.698+08:00] adb takeScreenshot 
+[2026-01-16T13:28:33.354+08:00] adb takeScreenshot  end
+[2026-01-16T13:28:33.354+08:00] adb.takeScreenshot completed
+[2026-01-16T13:28:33.354+08:00] Converting to base64
+[2026-01-16T13:28:33.354+08:00] screenshotBase64 end
+[2026-01-16T13:29:32.700+08:00] screenshotBase64 begin
+[2026-01-16T13:29:32.701+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:29:32.701+08:00] adb takeScreenshot 
+[2026-01-16T13:29:33.412+08:00] adb takeScreenshot  end
+[2026-01-16T13:29:33.412+08:00] adb.takeScreenshot completed
+[2026-01-16T13:29:33.412+08:00] Converting to base64
+[2026-01-16T13:29:33.413+08:00] screenshotBase64 end
+[2026-01-16T13:30:32.702+08:00] screenshotBase64 begin
+[2026-01-16T13:30:32.702+08:00] Taking screenshot via adb.takeScreenshot
+[2026-01-16T13:30:32.702+08:00] adb takeScreenshot 
+[2026-01-16T13:30:33.317+08:00] adb takeScreenshot  end
+[2026-01-16T13:30:33.317+08:00] adb.takeScreenshot completed
+[2026-01-16T13:30:33.317+08:00] Converting to base64
+[2026-01-16T13:30:33.318+08:00] screenshotBase64 end

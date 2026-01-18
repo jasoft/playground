@@ -1,0 +1,27 @@
+
+E:\Projects\playground\beamng\src\components\Car.jsx
+  148:8  error  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+  146 |
+  147 |       {/* 鐏鍔犻€熸晥鏋?*/}
+> 148 |       {isBoostActive.current && (
+      |        ^^^^^^^^^^^^^^^^^^^^^ Cannot access ref value during render
+  149 |         <>
+  150 |           <mesh position={[0.5, 0, -2.2]}>
+  151 |             <coneGeometry args={[0.2, 1.5, 8]} />  react-hooks/refs
+  148:8  error  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+  146 |
+  147 |       {/* 鐏鍔犻€熸晥鏋?*/}
+> 148 |       {isBoostActive.current && (
+      |        ^^^^^^^^^^^^^^^^^^^^^ Cannot access ref value during render
+  149 |         <>
+  150 |           <mesh position={[0.5, 0, -2.2]}>
+  151 |             <coneGeometry args={[0.2, 1.5, 8]} />  react-hooks/refs
+
+鉁?2 problems (2 errors, 0 warnings)
+

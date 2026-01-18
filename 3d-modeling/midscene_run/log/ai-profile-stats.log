@@ -1,0 +1,2 @@
+[2026-01-16T13:08:40.067+08:00] model, doubao-seed-1-6-vision-250815, mode, doubao-vision, ui-tars-version, undefined, prompt-tokens, 604, completion-tokens, 526, total-tokens, 1130, cost-ms, 10085, requestId, 02176854011078271685cf540b24f65bb9ab150e2034ed94a07b8, temperature, 0
+[2026-01-16T13:09:55.283+08:00] model, doubao-seed-1-6-vision-250815, mode, doubao-vision, ui-tars-version, undefined, prompt-tokens, 604, completion-tokens, 1612, total-tokens, 2216, cost-ms, 30447, requestId, 0217685401656901888091dae27cb68a8dc76ef712c2eb112a62c, temperature, 0

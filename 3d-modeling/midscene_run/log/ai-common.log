@@ -1,0 +1,4 @@
+[2026-01-16T13:08:40.069+08:00] adaptBboxToRect [ 433, 310, 561, 392 ] 360 640 offset 0 0 limit 360 640 vlMode doubao-vision
+[2026-01-16T13:08:40.069+08:00] adaptBboxToRect, result= { left: 156, top: 198, width: 46, height: 53 }
+[2026-01-16T13:09:55.284+08:00] adaptBboxToRect [ 0, 300, 997, 395 ] 360 640 offset 0 0 limit 360 640 vlMode doubao-vision
+[2026-01-16T13:09:55.285+08:00] adaptBboxToRect, result= { left: 0, top: 192, width: 359, height: 61 }

@@ -1,0 +1,155 @@
+[2026-01-16T11:28:50.290+08:00] callActionInActionSpace Scroll , {
+  deepThink: false,
+  screenshotIncluded: true,
+  domIncluded: false,
+  scrollType: 'singleAction',
+  direction: 'down',
+  distance: 500
+}
+[2026-01-16T11:28:50.290+08:00] actionPlan {
+  type: 'Scroll',
+  param: {
+    deepThink: false,
+    screenshotIncluded: true,
+    domIncluded: false,
+    scrollType: 'singleAction',
+    direction: 'down',
+    distance: 500
+  },
+  thought: ''
+}
+[2026-01-16T11:28:50.343+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_11-28-50-c0124496.html
+[2026-01-16T11:28:51.258+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_11-28-50-c0124496.html
+[2026-01-16T11:28:52.134+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_11-28-50-c0124496.html
+[2026-01-16T11:28:52.135+08:00] Using commonContextParser
+[2026-01-16T11:28:53.137+08:00] will get screenshot scale
+[2026-01-16T11:28:53.137+08:00] will get image info of base64
+[2026-01-16T11:28:53.496+08:00] image info of base64 done
+[2026-01-16T11:28:53.496+08:00] Computed screenshot scale 4 from screenshot width 1440 and page width 360
+[2026-01-16T11:28:53.496+08:00] computedScreenshotScale 4
+[2026-01-16T11:28:53.496+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T11:28:53.496+08:00] Resizing screenshot to 360x640
+[2026-01-16T11:28:57.114+08:00] Using commonContextParser
+[2026-01-16T11:28:57.607+08:00] will get screenshot scale
+[2026-01-16T11:28:57.607+08:00] computedScreenshotScale 4
+[2026-01-16T11:28:57.607+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T11:28:57.607+08:00] Resizing screenshot to 360x640
+[2026-01-16T11:28:57.734+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_11-28-50-c0124496.html
+[2026-01-16T11:28:58.572+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_11-28-50-c0124496.html
+[2026-01-16T11:28:59.432+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_11-28-50-c0124496.html
+[2026-01-16T13:08:26.793+08:00] callActionInActionSpace Scroll , {
+  deepThink: false,
+  screenshotIncluded: true,
+  domIncluded: false,
+  scrollType: 'singleAction',
+  direction: 'left',
+  distance: 500,
+  locate: {
+    prompt: '含有T+0ETF的panel',
+    deepThink: false,
+    cacheable: true,
+    xpath: undefined
+  }
+}
+[2026-01-16T13:08:26.794+08:00] actionPlan {
+  type: 'Scroll',
+  param: {
+    deepThink: false,
+    screenshotIncluded: true,
+    domIncluded: false,
+    scrollType: 'singleAction',
+    direction: 'left',
+    distance: 500,
+    locate: {
+      prompt: '含有T+0ETF的panel',
+      deepThink: false,
+      cacheable: true,
+      xpath: undefined
+    }
+  },
+  thought: ''
+}
+[2026-01-16T13:08:26.845+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:27.755+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:28.636+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:28.637+08:00] Using commonContextParser
+[2026-01-16T13:08:29.593+08:00] will get screenshot scale
+[2026-01-16T13:08:29.593+08:00] will get image info of base64
+[2026-01-16T13:08:29.850+08:00] image info of base64 done
+[2026-01-16T13:08:29.851+08:00] Computed screenshot scale 4 from screenshot width 1440 and page width 360
+[2026-01-16T13:08:29.851+08:00] computedScreenshotScale 4
+[2026-01-16T13:08:29.851+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T13:08:29.851+08:00] Resizing screenshot to 360x640
+[2026-01-16T13:08:40.088+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:40.957+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:40.958+08:00] Using commonContextParser
+[2026-01-16T13:08:41.628+08:00] will get screenshot scale
+[2026-01-16T13:08:41.628+08:00] computedScreenshotScale 4
+[2026-01-16T13:08:41.628+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T13:08:41.628+08:00] Resizing screenshot to 360x640
+[2026-01-16T13:08:43.945+08:00] Using commonContextParser
+[2026-01-16T13:08:44.732+08:00] will get screenshot scale
+[2026-01-16T13:08:44.732+08:00] computedScreenshotScale 4
+[2026-01-16T13:08:44.732+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T13:08:44.732+08:00] Resizing screenshot to 360x640
+[2026-01-16T13:08:44.878+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:45.776+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:08:46.641+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-08-26-709e496f.html
+[2026-01-16T13:09:21.541+08:00] callActionInActionSpace Scroll , {
+  deepThink: false,
+  screenshotIncluded: true,
+  domIncluded: false,
+  scrollType: 'singleAction',
+  direction: 'right',
+  distance: 500,
+  locate: {
+    prompt: '含有T+0ETF的panel',
+    deepThink: false,
+    cacheable: true,
+    xpath: undefined
+  }
+}
+[2026-01-16T13:09:21.541+08:00] actionPlan {
+  type: 'Scroll',
+  param: {
+    deepThink: false,
+    screenshotIncluded: true,
+    domIncluded: false,
+    scrollType: 'singleAction',
+    direction: 'right',
+    distance: 500,
+    locate: {
+      prompt: '含有T+0ETF的panel',
+      deepThink: false,
+      cacheable: true,
+      xpath: undefined
+    }
+  },
+  thought: ''
+}
+[2026-01-16T13:09:21.592+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:09:22.499+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:09:23.430+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:09:23.431+08:00] Using commonContextParser
+[2026-01-16T13:09:24.401+08:00] will get screenshot scale
+[2026-01-16T13:09:24.401+08:00] will get image info of base64
+[2026-01-16T13:09:24.709+08:00] image info of base64 done
+[2026-01-16T13:09:24.709+08:00] Computed screenshot scale 4 from screenshot width 1440 and page width 360
+[2026-01-16T13:09:24.709+08:00] computedScreenshotScale 4
+[2026-01-16T13:09:24.709+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T13:09:24.709+08:00] Resizing screenshot to 360x640
+[2026-01-16T13:09:55.304+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:09:56.173+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:09:56.174+08:00] Using commonContextParser
+[2026-01-16T13:09:56.855+08:00] will get screenshot scale
+[2026-01-16T13:09:56.855+08:00] computedScreenshotScale 4
+[2026-01-16T13:09:56.855+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T13:09:56.855+08:00] Resizing screenshot to 360x640
+[2026-01-16T13:09:59.180+08:00] Using commonContextParser
+[2026-01-16T13:10:00.024+08:00] will get screenshot scale
+[2026-01-16T13:10:00.024+08:00] computedScreenshotScale 4
+[2026-01-16T13:10:00.024+08:00] Applying computed screenshot scale: 4 (resize to logical size)
+[2026-01-16T13:10:00.025+08:00] Resizing screenshot to 360x640
+[2026-01-16T13:10:00.150+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:10:01.015+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
+[2026-01-16T13:10:01.927+08:00] writeOutActionDumps E:\Projects\playground\3d-modeling\midscene_run\report\android-2026-01-16_13-09-21-97f6733b.html
